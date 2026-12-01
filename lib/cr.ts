@@ -7,6 +7,8 @@ import { cardById } from "./cards";
 import { arenaNumberFor, arenaNumberByName } from "./arenas";
 
 const PROXY_BASE = "https://proxy.royaleapi.dev/v1";
+// Upstream statuses worth a short retry: rate limits, server errors and maintenance blips.
+const TRANSIENT = new Set([429, 500, 502, 503, 504]);
 
 // The official API reports a rarity-relative `maxLevel` (common 16, rare 14, epic 11,
 // legendary 8, champion 6). A card's in-game displayed level is the API level shifted by
@@ -186,17 +188,28 @@ export async function fetchCollection(rawTag: string): Promise<Collection> {
       // Player progression changes constantly — never cache.
       cache: "no-store",
     });
-    if (res.ok || (res.status !== 429 && res.status !== 503) || attempt >= 2) break;
+    if (res.ok || !TRANSIENT.has(res.status) || attempt >= 2) break;
     await new Promise((r) => setTimeout(r, 1000 * (attempt + 1)));
   }
 
   if (!res.ok) {
+    // The API explains itself in the body ({ reason: "inMaintenance" | "accessDenied" | ... }).
+    const reason = await res
+      .json()
+      .then((b: { reason?: string }) => b?.reason ?? "")
+      .catch(() => "");
+    console.error(`CR API ${res.status} for players/${tag}: ${reason || "no reason given"}`);
+    if (reason === "inMaintenance")
+      throw new CrApiError("Clash Royale is down for maintenance. Sync again once the game is back online.", 503);
     if (res.status === 404) throw new CrApiError(`No player found for tag #${tag}.`, 404);
     if (res.status === 403)
       throw new CrApiError("API rejected the token (check it and the allowlisted proxy IP).", 403);
-    if (res.status === 429 || res.status === 503)
-      throw new CrApiError("Clash Royale's servers are busy right now. Try syncing again in a moment.", res.status);
-    throw new CrApiError(`Clash Royale API error (${res.status}).`, res.status);
+    if (TRANSIENT.has(res.status))
+      throw new CrApiError(
+        "Clash Royale's servers aren't answering right now (often a maintenance break or update). Try again in a few minutes.",
+        503,
+      );
+    throw new CrApiError(`Clash Royale API error (${res.status}${reason ? `: ${reason}` : ""}).`, res.status);
   }
 
   const data = (await res.json()) as ApiPlayer;
