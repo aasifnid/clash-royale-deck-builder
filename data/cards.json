@@ -1218,6 +1218,20 @@
     "heroUrl": null
   },
   {
+    "id": 26000108,
+    "key": "barbarian-king",
+    "name": "Barbarian King",
+    "elixir": 7,
+    "type": "Troop",
+    "rarity": "Champion",
+    "arena": 0,
+    "hasEvolution": false,
+    "hasHero": false,
+    "iconUrl": "https://api-assets.clashroyale.com/cards/300/y_9ptoQP31ba01_EDFvXb7k9OotwUAhZRAkMbj2zmHk.png",
+    "evolutionUrl": null,
+    "heroUrl": null
+  },
+  {
     "id": 27000000,
     "key": "cannon",
     "name": "Cannon",

@@ -1,7 +1,7 @@
 {
-  "season": "2026-10",
+  "season": "2026-11",
   "sampledPlayers": 1000,
-  "sampledBattles": 23454,
+  "sampledBattles": 23516,
   "minGames": 15,
   "availableForms": {
     "evolutions": [
@@ -73,160 +73,160 @@
     ]
   },
   "matchups": {
-    "Control": {
-      "Beatdown": {
-        "games": 4231,
-        "wins": 2126
+    "Bait": {
+      "Bait": {
+        "games": 402,
+        "wins": 201
       },
       "Control": {
-        "games": 5048,
-        "wins": 2524
-      },
-      "Cycle": {
-        "games": 2042,
-        "wins": 1150
-      },
-      "Bait": {
-        "games": 1128,
-        "wins": 626
-      },
-      "Bridge Spam": {
-        "games": 1626,
-        "wins": 842
+        "games": 1223,
+        "wins": 438
       },
       "Siege": {
-        "games": 961,
-        "wins": 437
+        "games": 297,
+        "wins": 140
+      },
+      "Cycle": {
+        "games": 454,
+        "wins": 199
+      },
+      "Beatdown": {
+        "games": 1000,
+        "wins": 503
+      },
+      "Bridge Spam": {
+        "games": 530,
+        "wins": 228
+      }
+    },
+    "Control": {
+      "Bait": {
+        "games": 1223,
+        "wins": 785
+      },
+      "Beatdown": {
+        "games": 4200,
+        "wins": 2275
+      },
+      "Control": {
+        "games": 5438,
+        "wins": 2719
+      },
+      "Siege": {
+        "games": 1068,
+        "wins": 532
+      },
+      "Cycle": {
+        "games": 1722,
+        "wins": 1014
+      },
+      "Bridge Spam": {
+        "games": 1945,
+        "wins": 1006
       }
     },
     "Beatdown": {
       "Control": {
-        "games": 4231,
-        "wins": 2105
+        "games": 4200,
+        "wins": 1925
       },
       "Bait": {
-        "games": 1154,
-        "wins": 561
-      },
-      "Cycle": {
-        "games": 1748,
-        "wins": 898
+        "games": 1000,
+        "wins": 497
       },
       "Bridge Spam": {
-        "games": 1573,
-        "wins": 748
+        "games": 1691,
+        "wins": 763
+      },
+      "Cycle": {
+        "games": 1434,
+        "wins": 731
       },
       "Beatdown": {
-        "games": 4040,
-        "wins": 2020
+        "games": 3210,
+        "wins": 1605
       },
       "Siege": {
-        "games": 811,
-        "wins": 383
+        "games": 943,
+        "wins": 457
+      }
+    },
+    "Siege": {
+      "Bait": {
+        "games": 297,
+        "wins": 157
+      },
+      "Control": {
+        "games": 1068,
+        "wins": 536
+      },
+      "Bridge Spam": {
+        "games": 449,
+        "wins": 216
+      },
+      "Beatdown": {
+        "games": 943,
+        "wins": 486
+      },
+      "Cycle": {
+        "games": 394,
+        "wins": 168
+      },
+      "Siege": {
+        "games": 262,
+        "wins": 131
       }
     },
     "Cycle": {
-      "Control": {
-        "games": 2042,
-        "wins": 892
-      },
       "Bait": {
-        "games": 498,
-        "wins": 286
-      },
-      "Cycle": {
-        "games": 906,
-        "wins": 453
-      },
-      "Bridge Spam": {
-        "games": 683,
-        "wins": 341
-      },
-      "Beatdown": {
-        "games": 1748,
-        "wins": 850
-      },
-      "Siege": {
-        "games": 409,
-        "wins": 245
-      }
-    },
-    "Bait": {
-      "Beatdown": {
-        "games": 1154,
-        "wins": 593
+        "games": 454,
+        "wins": 255
       },
       "Control": {
-        "games": 1128,
-        "wins": 502
-      },
-      "Bait": {
-        "games": 356,
-        "wins": 178
-      },
-      "Cycle": {
-        "games": 498,
-        "wins": 212
+        "games": 1722,
+        "wins": 708
       },
       "Bridge Spam": {
-        "games": 431,
-        "wins": 199
+        "games": 745,
+        "wins": 376
+      },
+      "Beatdown": {
+        "games": 1434,
+        "wins": 703
       },
       "Siege": {
-        "games": 232,
-        "wins": 87
+        "games": 394,
+        "wins": 226
+      },
+      "Cycle": {
+        "games": 650,
+        "wins": 325
       }
     },
     "Bridge Spam": {
       "Control": {
-        "games": 1626,
-        "wins": 784
-      },
-      "Bait": {
-        "games": 431,
-        "wins": 232
+        "games": 1945,
+        "wins": 939
       },
       "Cycle": {
-        "games": 683,
-        "wins": 342
-      },
-      "Bridge Spam": {
-        "games": 642,
-        "wins": 321
+        "games": 745,
+        "wins": 369
       },
       "Beatdown": {
-        "games": 1573,
-        "wins": 825
+        "games": 1691,
+        "wins": 928
       },
       "Siege": {
-        "games": 355,
-        "wins": 178
-      }
-    },
-    "Siege": {
-      "Control": {
-        "games": 961,
-        "wins": 524
+        "games": 449,
+        "wins": 233
+      },
+      "Bridge Spam": {
+        "games": 880,
+        "wins": 440
       },
       "Bait": {
-        "games": 232,
-        "wins": 145
-      },
-      "Beatdown": {
-        "games": 811,
-        "wins": 428
-      },
-      "Cycle": {
-        "games": 409,
-        "wins": 164
-      },
-      "Bridge Spam": {
-        "games": 355,
-        "wins": 177
-      },
-      "Siege": {
-        "games": 152,
-        "wins": 76
+        "games": 530,
+        "wins": 302
       }
     }
   },
@@ -234,9 +234,77 @@
     {
       "id": "meta-1",
       "archetype": "Control",
-      "usage": 2527,
-      "wins": 1329,
-      "winRate": 52.6,
+      "usage": 2715,
+      "wins": 1532,
+      "winRate": 56.4,
+      "avgElixir": 3.3,
+      "cards": [
+        "skeletons",
+        "barbarian-barrel",
+        "ice-wizard",
+        "knight",
+        "furnace",
+        "goblin-hut",
+        "poison",
+        "graveyard"
+      ],
+      "evolutions": [
+        "furnace",
+        "knight"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "barbarian-barrel",
+            "furnace",
+            "goblin-hut",
+            "graveyard",
+            "ice-wizard",
+            "knight",
+            "poison",
+            "skeletons"
+          ],
+          "games": 2659,
+          "wins": 1503
+        },
+        {
+          "cards": [
+            "furnace",
+            "goblin-hut",
+            "graveyard",
+            "ice-wizard",
+            "knight",
+            "poison",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 43,
+          "wins": 23
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "berserker",
+            "furnace",
+            "goblin-hut",
+            "graveyard",
+            "ice-spirit",
+            "knight",
+            "poison"
+          ],
+          "games": 3,
+          "wins": 1
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-2",
+      "archetype": "Control",
+      "usage": 1794,
+      "wins": 1017,
+      "winRate": 56.6,
       "avgElixir": 3,
       "cards": [
         "skeletons",
@@ -265,8 +333,8 @@
             "minion-giant",
             "skeletons"
           ],
-          "games": 2006,
-          "wins": 1049
+          "games": 850,
+          "wins": 481
         },
         {
           "cards": [
@@ -279,8 +347,8 @@
             "minion-giant",
             "skeletons"
           ],
-          "games": 411,
-          "wins": 230
+          "games": 497,
+          "wins": 282
         },
         {
           "cards": [
@@ -293,8 +361,22 @@
             "skeletons",
             "the-log"
           ],
-          "games": 43,
-          "wins": 24
+          "games": 313,
+          "wins": 187
+        },
+        {
+          "cards": [
+            "bats",
+            "cannon",
+            "fireball",
+            "ice-wizard",
+            "knight",
+            "minion-giant",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 79,
+          "wins": 41
         },
         {
           "cards": [
@@ -307,13 +389,13 @@
             "minion-giant",
             "skeletons"
           ],
-          "games": 27,
-          "wins": 12
+          "games": 32,
+          "wins": 17
         },
         {
           "cards": [
             "cannon",
-            "electro-spirit",
+            "fire-spirit",
             "fireball",
             "ice-wizard",
             "knight",
@@ -321,32 +403,46 @@
             "skeletons",
             "the-log"
           ],
-          "games": 19,
-          "wins": 5
+          "games": 6,
+          "wins": 1
         },
         {
           "cards": [
+            "cannon",
+            "fire-spirit",
+            "ice-wizard",
+            "knight",
+            "lightning",
+            "minion-giant",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 5,
+          "wins": 1
+        },
+        {
+          "cards": [
+            "arrows",
             "bats",
             "cannon",
-            "fireball",
+            "electro-spirit",
             "ice-wizard",
             "knight",
             "minion-giant",
-            "skeletons",
             "the-log"
           ],
-          "games": 9,
-          "wins": 5
+          "games": 3,
+          "wins": 3
         },
         {
           "cards": [
             "barbarian-barrel",
-            "bats",
             "cannon",
+            "fire-spirit",
             "ice-wizard",
             "knight",
+            "lightning",
             "minion-giant",
-            "poison",
             "skeletons"
           ],
           "games": 3,
@@ -356,20 +452,20 @@
       "momentum": 0
     },
     {
-      "id": "meta-2",
+      "id": "meta-3",
       "archetype": "Bridge Spam",
-      "usage": 2055,
-      "wins": 1068,
-      "winRate": 51.9,
-      "avgElixir": 3.6,
+      "usage": 1339,
+      "wins": 717,
+      "winRate": 53.5,
+      "avgElixir": 4.1,
       "cards": [
-        "heal-spirit",
         "bandit",
         "arrows",
         "battle-ram",
-        "electro-wizard",
         "lumberjack",
-        "furnace",
+        "mother-witch",
+        "zappies",
+        "bowler",
         "giant-skeleton"
       ],
       "evolutions": [
@@ -383,249 +479,167 @@
             "arrows",
             "bandit",
             "battle-ram",
-            "electro-wizard",
-            "furnace",
-            "giant-skeleton",
-            "heal-spirit",
-            "lumberjack"
-          ],
-          "games": 1559,
-          "wins": 810
-        },
-        {
-          "cards": [
-            "bandit",
-            "battle-ram",
-            "electro-wizard",
-            "furnace",
-            "giant-skeleton",
-            "heal-spirit",
-            "lumberjack",
-            "mother-witch"
-          ],
-          "games": 202,
-          "wins": 106
-        },
-        {
-          "cards": [
-            "arrows",
-            "bandit",
-            "battle-ram",
-            "electro-wizard",
-            "furnace",
-            "giant-skeleton",
-            "mother-witch",
-            "royal-ghost"
-          ],
-          "games": 96,
-          "wins": 54
-        },
-        {
-          "cards": [
-            "arrows",
-            "bandit",
-            "battle-ram",
-            "electro-wizard",
-            "giant-skeleton",
-            "heal-spirit",
-            "lumberjack",
-            "mother-witch"
-          ],
-          "games": 90,
-          "wins": 47
-        },
-        {
-          "cards": [
-            "arrows",
-            "bandit",
-            "battle-ram",
-            "electro-wizard",
-            "furnace",
-            "giant-skeleton",
-            "heal-spirit",
-            "royal-ghost"
-          ],
-          "games": 51,
-          "wins": 29
-        },
-        {
-          "cards": [
-            "arrows",
-            "battle-ram",
-            "electro-wizard",
-            "giant-skeleton",
-            "heal-spirit",
-            "lumberjack",
-            "mother-witch",
-            "royal-ghost"
-          ],
-          "games": 12,
-          "wins": 6
-        },
-        {
-          "cards": [
-            "bandit",
-            "battle-ram",
-            "electro-wizard",
-            "furnace",
-            "giant-skeleton",
-            "heal-spirit",
-            "mother-witch",
-            "royal-ghost"
-          ],
-          "games": 8,
-          "wins": 5
-        },
-        {
-          "cards": [
-            "battle-ram",
-            "electro-wizard",
-            "furnace",
-            "giant-skeleton",
-            "giant-snowball",
-            "heal-spirit",
-            "lumberjack",
-            "royal-ghost"
-          ],
-          "games": 7,
-          "wins": 4
-        },
-        {
-          "cards": [
-            "arrows",
-            "battle-ram",
-            "electro-wizard",
-            "furnace",
-            "giant-skeleton",
-            "heal-spirit",
-            "lumberjack",
-            "royal-ghost"
-          ],
-          "games": 6,
-          "wins": 1
-        },
-        {
-          "cards": [
-            "arrows",
-            "bandit",
-            "battle-ram",
-            "electro-wizard",
-            "furnace",
-            "giant-skeleton",
-            "lumberjack",
-            "royal-ghost"
-          ],
-          "games": 4,
-          "wins": 1
-        },
-        {
-          "cards": [
-            "arrows",
-            "bandit",
-            "battle-ram",
-            "electro-wizard",
+            "bowler",
             "giant-skeleton",
             "lumberjack",
             "mother-witch",
             "zappies"
           ],
-          "games": 3,
-          "wins": 1
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-3",
-      "archetype": "Control",
-      "usage": 1672,
-      "wins": 862,
-      "winRate": 51.5,
-      "avgElixir": 3.3,
-      "cards": [
-        "skeletons",
-        "barbarian-barrel",
-        "ice-wizard",
-        "knight",
-        "furnace",
-        "goblin-hut",
-        "poison",
-        "graveyard"
-      ],
-      "evolutions": [
-        "furnace",
-        "knight"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "barbarian-barrel",
-            "furnace",
-            "goblin-hut",
-            "graveyard",
-            "ice-wizard",
-            "knight",
-            "poison",
-            "skeletons"
-          ],
-          "games": 1635,
-          "wins": 846
+          "games": 1010,
+          "wins": 561
         },
         {
           "cards": [
-            "barbarian-barrel",
+            "bandit",
+            "battle-ram",
+            "bowler",
             "furnace",
-            "goblin-hut",
-            "graveyard",
-            "ice-wizard",
-            "knight",
-            "poison",
-            "tornado"
+            "giant-skeleton",
+            "lumberjack",
+            "mother-witch",
+            "zappies"
           ],
-          "games": 10,
+          "games": 77,
+          "wins": 34
+        },
+        {
+          "cards": [
+            "bandit",
+            "battle-ram",
+            "bowler",
+            "furnace",
+            "giant-skeleton",
+            "mother-witch",
+            "zap",
+            "zappies"
+          ],
+          "games": 59,
+          "wins": 35
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "bowler",
+            "electro-wizard",
+            "giant-skeleton",
+            "lumberjack",
+            "mother-witch"
+          ],
+          "games": 43,
+          "wins": 25
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "bowler",
+            "electro-wizard",
+            "giant-skeleton",
+            "mother-witch",
+            "royal-ghost"
+          ],
+          "games": 26,
+          "wins": 7
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "bowler",
+            "furnace",
+            "giant-skeleton",
+            "lumberjack",
+            "mother-witch"
+          ],
+          "games": 14,
           "wins": 8
         },
         {
           "cards": [
-            "barbarian-barrel",
-            "furnace",
-            "goblin-hut",
-            "graveyard",
-            "ice-spirit",
-            "ice-wizard",
-            "knight",
-            "poison"
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "bowler",
+            "electro-wizard",
+            "giant-skeleton",
+            "mother-witch",
+            "zappies"
           ],
-          "games": 9,
+          "games": 10,
           "wins": 6
         },
         {
           "cards": [
-            "barbarian-barrel",
-            "furnace",
-            "goblin-hut",
-            "graveyard",
-            "ice-spirit",
-            "knight",
-            "poison",
-            "skeletons"
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "bowler",
+            "giant-skeleton",
+            "mother-witch",
+            "royal-ghost",
+            "zappies"
           ],
-          "games": 7,
-          "wins": 1
+          "games": 9,
+          "wins": 7
         },
         {
           "cards": [
-            "barbarian-barrel",
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "bowler",
             "furnace",
-            "goblin-hut",
-            "goblins",
-            "graveyard",
-            "ice-wizard",
-            "knight",
-            "poison"
+            "giant-skeleton",
+            "lumberjack",
+            "zappies"
           ],
-          "games": 3,
+          "games": 8,
+          "wins": 2
+        },
+        {
+          "cards": [
+            "arrows",
+            "battle-ram",
+            "bowler",
+            "fisherman",
+            "giant-skeleton",
+            "lumberjack",
+            "mother-witch",
+            "zappies"
+          ],
+          "games": 7,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "bowler",
+            "giant-skeleton",
+            "heal-spirit",
+            "lumberjack",
+            "zappies"
+          ],
+          "games": 6,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "bowler",
+            "giant-skeleton",
+            "hunter",
+            "lumberjack",
+            "mother-witch"
+          ],
+          "games": 5,
           "wins": 0
         }
       ],
@@ -633,17 +647,209 @@
     },
     {
       "id": "meta-4",
+      "archetype": "Bait",
+      "usage": 1139,
+      "wins": 550,
+      "winRate": 48.3,
+      "avgElixir": 3.3,
+      "cards": [
+        "ice-spirit",
+        "the-log",
+        "goblin-barrel",
+        "knight",
+        "princess",
+        "goblin-gang",
+        "inferno-tower",
+        "rocket"
+      ],
+      "evolutions": [
+        "goblin-barrel",
+        "princess"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "goblin-barrel",
+            "goblin-gang",
+            "ice-spirit",
+            "inferno-tower",
+            "knight",
+            "princess",
+            "rocket",
+            "the-log"
+          ],
+          "games": 854,
+          "wins": 422
+        },
+        {
+          "cards": [
+            "dart-goblin",
+            "goblin-barrel",
+            "ice-spirit",
+            "inferno-tower",
+            "knight",
+            "princess",
+            "skeleton-army",
+            "the-log"
+          ],
+          "games": 202,
+          "wins": 99
+        },
+        {
+          "cards": [
+            "electro-spirit",
+            "goblin-barrel",
+            "goblin-gang",
+            "inferno-tower",
+            "knight",
+            "princess",
+            "rocket",
+            "the-log"
+          ],
+          "games": 40,
+          "wins": 15
+        },
+        {
+          "cards": [
+            "goblin-barrel",
+            "goblin-gang",
+            "inferno-tower",
+            "knight",
+            "princess",
+            "rocket",
+            "skeleton-army",
+            "the-log"
+          ],
+          "games": 12,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "dart-goblin",
+            "goblin-barrel",
+            "goblin-gang",
+            "ice-spirit",
+            "inferno-tower",
+            "knight",
+            "princess",
+            "the-log"
+          ],
+          "games": 12,
+          "wins": 3
+        },
+        {
+          "cards": [
+            "goblin-barrel",
+            "ice-spirit",
+            "inferno-tower",
+            "knight",
+            "princess",
+            "rocket",
+            "skeleton-army",
+            "the-log"
+          ],
+          "games": 6,
+          "wins": 1
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-5",
+      "archetype": "Cycle",
+      "usage": 1127,
+      "wins": 543,
+      "winRate": 48.2,
+      "avgElixir": 2.6,
+      "cards": [
+        "skeletons",
+        "ice-spirit",
+        "the-log",
+        "ice-golem",
+        "cannon",
+        "musketeer",
+        "hog-rider",
+        "fireball"
+      ],
+      "evolutions": [
+        "cannon",
+        "skeletons"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "cannon",
+            "fireball",
+            "hog-rider",
+            "ice-golem",
+            "ice-spirit",
+            "musketeer",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 1055,
+          "wins": 512
+        },
+        {
+          "cards": [
+            "cannon",
+            "hog-rider",
+            "ice-golem",
+            "ice-spirit",
+            "lightning",
+            "musketeer",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 31,
+          "wins": 13
+        },
+        {
+          "cards": [
+            "cannon",
+            "fireball",
+            "hog-rider",
+            "ice-spirit",
+            "knight",
+            "musketeer",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 18,
+          "wins": 10
+        },
+        {
+          "cards": [
+            "cannon",
+            "electro-spirit",
+            "hog-rider",
+            "ice-golem",
+            "lightning",
+            "musketeer",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 15,
+          "wins": 5
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-6",
       "archetype": "Beatdown",
-      "usage": 1388,
-      "wins": 734,
-      "winRate": 52.8,
+      "usage": 1115,
+      "wins": 574,
+      "winRate": 51.4,
       "avgElixir": 4.4,
       "cards": [
         "barbarian-barrel",
         "tornado",
         "baby-dragon",
-        "mother-witch",
         "goblin-hut",
+        "mother-witch",
         "bowler",
         "lightning",
         "electro-giant"
@@ -665,8 +871,36 @@
             "mother-witch",
             "tornado"
           ],
-          "games": 708,
-          "wins": 374
+          "games": 807,
+          "wins": 427
+        },
+        {
+          "cards": [
+            "baby-dragon",
+            "barbarian-barrel",
+            "bowler",
+            "electro-giant",
+            "goblin-hut",
+            "lightning",
+            "skeletons",
+            "tornado"
+          ],
+          "games": 78,
+          "wins": 44
+        },
+        {
+          "cards": [
+            "baby-dragon",
+            "barbarian-barrel",
+            "bowler",
+            "electro-giant",
+            "goblin-cage",
+            "knight",
+            "lightning",
+            "tornado"
+          ],
+          "games": 49,
+          "wins": 19
         },
         {
           "cards": [
@@ -679,8 +913,8 @@
             "lightning",
             "tornado"
           ],
-          "games": 119,
-          "wins": 62
+          "games": 42,
+          "wins": 18
         },
         {
           "cards": [
@@ -689,40 +923,12 @@
             "bowler",
             "electro-giant",
             "goblin-hut",
-            "knight",
+            "ice-wizard",
             "lightning",
-            "tornado"
-          ],
-          "games": 75,
-          "wins": 31
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "barbarian-barrel",
-            "bowler",
-            "electro-giant",
-            "goblin-hut",
-            "lightning",
-            "skeletons",
-            "tornado"
-          ],
-          "games": 38,
-          "wins": 19
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "bowler",
-            "electro-giant",
-            "goblin-demolisher",
-            "goblin-hut",
-            "lightning",
-            "mother-witch",
             "tornado"
           ],
           "games": 37,
-          "wins": 19
+          "wins": 22
         },
         {
           "cards": [
@@ -735,22 +941,50 @@
             "lightning",
             "tornado"
           ],
-          "games": 34,
-          "wins": 16
+          "games": 18,
+          "wins": 10
         },
         {
           "cards": [
             "baby-dragon",
+            "barbarian-barrel",
+            "bowler",
+            "electro-giant",
+            "goblin-hut",
+            "knight",
+            "lightning",
+            "tornado"
+          ],
+          "games": 14,
+          "wins": 6
+        },
+        {
+          "cards": [
+            "baby-dragon",
+            "barbarian-barrel",
+            "bowler",
+            "electro-giant",
+            "goblin-hut",
+            "lightning",
+            "mini-pekka",
+            "tornado"
+          ],
+          "games": 11,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "baby-dragon",
+            "barbarian-barrel",
             "bowler",
             "cannon",
             "electro-giant",
-            "guards",
+            "ice-wizard",
             "lightning",
-            "royal-delivery",
             "tornado"
           ],
-          "games": 32,
-          "wins": 22
+          "games": 11,
+          "wins": 9
         },
         {
           "cards": [
@@ -763,213 +997,33 @@
             "lightning",
             "tornado"
           ],
-          "games": 30,
-          "wins": 21
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "barbarian-barrel",
-            "berserker",
-            "bowler",
-            "electro-giant",
-            "goblin-hut",
-            "lightning",
-            "tornado"
-          ],
-          "games": 30,
-          "wins": 23
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "barbarian-barrel",
-            "berserker",
-            "bowler",
-            "electro-giant",
-            "goblin-cage",
-            "lightning",
-            "tornado"
-          ],
-          "games": 29,
-          "wins": 18
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "barbarian-barrel",
-            "bowler",
-            "electro-giant",
-            "goblin-hut",
-            "lightning",
-            "tornado",
-            "valkyrie"
-          ],
-          "games": 27,
-          "wins": 18
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "barbarian-barrel",
-            "bowler",
-            "electro-giant",
-            "goblin-cage",
-            "knight",
-            "lightning",
-            "tornado"
-          ],
-          "games": 27,
-          "wins": 15
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-5",
-      "archetype": "Cycle",
-      "usage": 1188,
-      "wins": 614,
-      "winRate": 51.6,
-      "avgElixir": 2.9,
-      "cards": [
-        "skeletons",
-        "ice-spirit",
-        "the-log",
-        "cannon",
-        "earthquake",
-        "royal-delivery",
-        "archer-queen",
-        "royal-hogs"
-      ],
-      "evolutions": [
-        "cannon",
-        "royal-hogs"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "archer-queen",
-            "cannon",
-            "earthquake",
-            "ice-spirit",
-            "royal-delivery",
-            "royal-hogs",
-            "skeletons",
-            "the-log"
-          ],
-          "games": 904,
-          "wins": 455
-        },
-        {
-          "cards": [
-            "archer-queen",
-            "cannon",
-            "earthquake",
-            "fire-spirit",
-            "royal-delivery",
-            "royal-hogs",
-            "skeletons",
-            "the-log"
-          ],
-          "games": 125,
-          "wins": 76
-        },
-        {
-          "cards": [
-            "archer-queen",
-            "cannon",
-            "earthquake",
-            "electro-spirit",
-            "royal-delivery",
-            "royal-hogs",
-            "skeletons",
-            "the-log"
-          ],
-          "games": 65,
-          "wins": 34
-        },
-        {
-          "cards": [
-            "archer-queen",
-            "bomber",
-            "cannon",
-            "earthquake",
-            "ice-spirit",
-            "royal-delivery",
-            "royal-hogs",
-            "skeletons"
-          ],
-          "games": 54,
-          "wins": 29
-        },
-        {
-          "cards": [
-            "archer-queen",
-            "cannon",
-            "fireball",
-            "ice-spirit",
-            "knight",
-            "royal-hogs",
-            "skeletons",
-            "the-log"
-          ],
-          "games": 11,
+          "games": 10,
           "wins": 7
         },
         {
           "cards": [
-            "archer-queen",
-            "bomber",
-            "cannon",
-            "earthquake",
-            "electro-spirit",
-            "goblins",
-            "royal-delivery",
-            "royal-hogs"
-          ],
-          "games": 10,
-          "wins": 5
-        },
-        {
-          "cards": [
-            "archer-queen",
-            "bomber",
-            "cannon",
-            "earthquake",
-            "electro-spirit",
-            "royal-delivery",
-            "royal-hogs",
-            "skeletons"
-          ],
-          "games": 5,
-          "wins": 5
-        },
-        {
-          "cards": [
-            "archer-queen",
-            "cannon",
-            "electro-spirit",
-            "fireball",
-            "ice-golem",
-            "royal-hogs",
-            "skeletons",
-            "the-log"
+            "baby-dragon",
+            "barbarian-barrel",
+            "bowler",
+            "electro-giant",
+            "goblin-hut",
+            "guards",
+            "lightning",
+            "tornado"
           ],
           "games": 4,
           "wins": 1
         },
         {
           "cards": [
-            "archer-queen",
-            "cannon",
-            "ice-spirit",
-            "poison",
-            "royal-delivery",
-            "royal-hogs",
-            "skeletons",
-            "the-log"
+            "baby-dragon",
+            "barbarian-barrel",
+            "bowler",
+            "electro-giant",
+            "furnace",
+            "goblin-hut",
+            "lightning",
+            "tornado"
           ],
           "games": 3,
           "wins": 0
@@ -978,112 +1032,16 @@
       "momentum": 0
     },
     {
-      "id": "meta-6",
-      "archetype": "Control",
-      "usage": 1152,
-      "wins": 582,
-      "winRate": 50.5,
-      "avgElixir": 4,
-      "cards": [
-        "giant-snowball",
-        "guards",
-        "arrows",
-        "zappies",
-        "bowler",
-        "witch",
-        "graveyard",
-        "giant"
-      ],
-      "evolutions": [
-        "witch",
-        "giant-snowball"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "arrows",
-            "bowler",
-            "giant",
-            "giant-snowball",
-            "graveyard",
-            "guards",
-            "witch",
-            "zappies"
-          ],
-          "games": 831,
-          "wins": 428
-        },
-        {
-          "cards": [
-            "arrows",
-            "bowler",
-            "giant",
-            "giant-snowball",
-            "graveyard",
-            "mini-pekka",
-            "minions",
-            "witch"
-          ],
-          "games": 171,
-          "wins": 87
-        },
-        {
-          "cards": [
-            "arrows",
-            "bowler",
-            "giant",
-            "giant-snowball",
-            "graveyard",
-            "minions",
-            "witch",
-            "zappies"
-          ],
-          "games": 92,
-          "wins": 49
-        },
-        {
-          "cards": [
-            "arrows",
-            "bowler",
-            "giant",
-            "giant-snowball",
-            "graveyard",
-            "mini-pekka",
-            "witch",
-            "zappies"
-          ],
-          "games": 31,
-          "wins": 12
-        },
-        {
-          "cards": [
-            "arrows",
-            "bowler",
-            "giant",
-            "giant-snowball",
-            "graveyard",
-            "guards",
-            "minions",
-            "witch"
-          ],
-          "games": 10,
-          "wins": 2
-        }
-      ],
-      "momentum": 0
-    },
-    {
       "id": "meta-7",
       "archetype": "Bridge Spam",
-      "usage": 1148,
-      "wins": 608,
-      "winRate": 52.9,
+      "usage": 1080,
+      "wins": 557,
+      "winRate": 51.5,
       "avgElixir": 3.9,
       "cards": [
         "zap",
-        "royal-ghost",
         "bandit",
+        "royal-ghost",
         "electro-wizard",
         "battle-ram",
         "magic-archer",
@@ -1107,8 +1065,8 @@
             "royal-ghost",
             "zap"
           ],
-          "games": 315,
-          "wins": 183
+          "games": 319,
+          "wins": 159
         },
         {
           "cards": [
@@ -1121,8 +1079,8 @@
             "royal-ghost",
             "zap"
           ],
-          "games": 255,
-          "wins": 138
+          "games": 184,
+          "wins": 95
         },
         {
           "cards": [
@@ -1135,50 +1093,8 @@
             "royal-ghost",
             "zap"
           ],
-          "games": 244,
-          "wins": 121
-        },
-        {
-          "cards": [
-            "archers",
-            "bandit",
-            "battle-ram",
-            "electro-wizard",
-            "fireball",
-            "pekka",
-            "royal-ghost",
-            "zap"
-          ],
-          "games": 47,
-          "wins": 28
-        },
-        {
-          "cards": [
-            "bandit",
-            "battle-ram",
-            "electro-wizard",
-            "furnace",
-            "golden-knight",
-            "pekka",
-            "royal-ghost",
-            "zap"
-          ],
-          "games": 40,
-          "wins": 20
-        },
-        {
-          "cards": [
-            "arrows",
-            "bandit",
-            "battle-ram",
-            "electro-wizard",
-            "heal-spirit",
-            "mother-witch",
-            "pekka",
-            "royal-ghost"
-          ],
-          "games": 39,
-          "wins": 18
+          "games": 142,
+          "wins": 71
         },
         {
           "cards": [
@@ -1191,8 +1107,8 @@
             "skeleton-dragons",
             "zap"
           ],
-          "games": 25,
-          "wins": 16
+          "games": 84,
+          "wins": 52
         },
         {
           "cards": [
@@ -1200,13 +1116,69 @@
             "bandit",
             "battle-ram",
             "electro-wizard",
-            "furnace",
-            "heal-spirit",
+            "magic-archer",
+            "pekka",
+            "royal-ghost",
+            "zap"
+          ],
+          "games": 64,
+          "wins": 33
+        },
+        {
+          "cards": [
+            "arrows",
+            "baby-dragon",
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "pekka",
+            "royal-ghost",
+            "zap"
+          ],
+          "games": 64,
+          "wins": 38
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "mother-witch",
+            "pekka",
+            "royal-ghost",
+            "zap"
+          ],
+          "games": 51,
+          "wins": 43
+        },
+        {
+          "cards": [
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "fireball",
+            "minions",
+            "pekka",
+            "royal-ghost",
+            "zap"
+          ],
+          "games": 51,
+          "wins": 18
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
             "lumberjack",
-            "pekka"
+            "mother-witch",
+            "pekka",
+            "royal-ghost"
           ],
-          "games": 19,
-          "wins": 7
+          "games": 32,
+          "wins": 16
         },
         {
           "cards": [
@@ -1214,55 +1186,41 @@
             "battle-ram",
             "electro-wizard",
             "fireball",
-            "furnace",
+            "giant-snowball",
+            "magic-archer",
             "pekka",
-            "rage",
             "royal-ghost"
           ],
-          "games": 17,
-          "wins": 12
+          "games": 14,
+          "wins": 11
         },
         {
           "cards": [
             "bandit",
             "battle-ram",
             "electro-wizard",
-            "fireball",
-            "minions",
-            "pekka",
-            "rage",
-            "royal-ghost"
-          ],
-          "games": 13,
-          "wins": 6
-        },
-        {
-          "cards": [
-            "bandit",
-            "battle-ram",
-            "electro-wizard",
-            "minions",
+            "magic-archer",
             "pekka",
             "poison",
             "royal-ghost",
             "zap"
           ],
-          "games": 13,
-          "wins": 7
+          "games": 11,
+          "wins": 3
         },
         {
           "cards": [
-            "arrows",
             "bandit",
             "battle-ram",
             "electro-wizard",
             "fireball",
-            "furnace",
+            "lumberjack",
+            "mother-witch",
             "pekka",
-            "royal-ghost"
+            "zap"
           ],
-          "games": 10,
-          "wins": 1
+          "games": 6,
+          "wins": 0
         }
       ],
       "momentum": 0
@@ -1270,272 +1228,370 @@
     {
       "id": "meta-8",
       "archetype": "Control",
-      "usage": 1086,
-      "wins": 598,
-      "winRate": 54.9,
-      "avgElixir": 2.8,
+      "usage": 1050,
+      "wins": 558,
+      "winRate": 53.1,
+      "avgElixir": 2.6,
       "cards": [
         "ice-spirit",
         "wall-breakers",
+        "berserker",
         "goblin-barrel",
-        "skeleton-army",
+        "princess",
         "dart-goblin",
         "cannon",
-        "princess",
         "valkyrie"
       ],
       "evolutions": [
         "goblin-barrel",
-        "skeleton-army"
+        "wall-breakers"
       ],
       "towerTroop": null,
       "variants": [
         {
           "cards": [
+            "berserker",
             "cannon",
             "dart-goblin",
             "goblin-barrel",
             "ice-spirit",
             "princess",
-            "skeleton-army",
             "valkyrie",
             "wall-breakers"
           ],
-          "games": 1017,
-          "wins": 561
-        },
-        {
-          "cards": [
-            "cannon",
-            "dart-goblin",
-            "electro-spirit",
-            "goblin-barrel",
-            "princess",
-            "skeleton-army",
-            "valkyrie",
-            "wall-breakers"
-          ],
-          "games": 62,
-          "wins": 35
-        },
-        {
-          "cards": [
-            "dart-goblin",
-            "electro-spirit",
-            "goblin-barrel",
-            "goblin-gang",
-            "princess",
-            "skeleton-army",
-            "valkyrie",
-            "wall-breakers"
-          ],
-          "games": 4,
-          "wins": 2
+          "games": 1045,
+          "wins": 557
         }
       ],
       "momentum": 0
     },
     {
       "id": "meta-9",
-      "archetype": "Cycle",
-      "usage": 1019,
-      "wins": 478,
-      "winRate": 47,
-      "avgElixir": 2.6,
+      "archetype": "Bridge Spam",
+      "usage": 987,
+      "wins": 461,
+      "winRate": 46.8,
+      "avgElixir": 3.8,
       "cards": [
-        "skeletons",
-        "ice-spirit",
-        "the-log",
-        "ice-golem",
-        "cannon",
-        "musketeer",
-        "fireball",
-        "hog-rider"
+        "heal-spirit",
+        "bandit",
+        "battle-ram",
+        "electro-wizard",
+        "lumberjack",
+        "furnace",
+        "mother-witch",
+        "giant-skeleton"
       ],
       "evolutions": [
-        "cannon",
-        "skeletons"
+        "battle-ram",
+        "lumberjack"
       ],
       "towerTroop": null,
       "variants": [
         {
           "cards": [
-            "cannon",
-            "fireball",
-            "hog-rider",
-            "ice-golem",
-            "ice-spirit",
-            "musketeer",
-            "skeletons",
-            "the-log"
-          ],
-          "games": 1002,
-          "wins": 465
-        },
-        {
-          "cards": [
-            "cannon",
-            "electro-spirit",
-            "fireball",
-            "hog-rider",
-            "ice-golem",
-            "musketeer",
-            "skeletons",
-            "the-log"
-          ],
-          "games": 9,
-          "wins": 7
-        },
-        {
-          "cards": [
-            "cannon",
-            "hog-rider",
-            "ice-golem",
-            "ice-spirit",
-            "lightning",
-            "musketeer",
-            "skeletons",
-            "the-log"
-          ],
-          "games": 4,
-          "wins": 4
-        },
-        {
-          "cards": [
-            "cannon",
-            "fireball",
-            "hog-rider",
-            "ice-spirit",
-            "knight",
-            "musketeer",
-            "skeletons",
-            "the-log"
-          ],
-          "games": 3,
-          "wins": 2
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-10",
-      "archetype": "Beatdown",
-      "usage": 902,
-      "wins": 452,
-      "winRate": 50.1,
-      "avgElixir": 4.1,
-      "cards": [
-        "zap",
-        "mega-minion",
-        "tombstone",
-        "baby-dragon",
-        "fireball",
-        "balloon",
-        "barbarians",
-        "lava-hound"
-      ],
-      "evolutions": [
-        "zap",
-        "baby-dragon"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "baby-dragon",
-            "balloon",
-            "barbarians",
-            "fireball",
-            "lava-hound",
-            "mega-minion",
-            "tombstone",
-            "zap"
-          ],
-          "games": 593,
-          "wins": 314
-        },
-        {
-          "cards": [
-            "balloon",
-            "barbarians",
-            "fireball",
-            "lava-hound",
-            "mega-minion",
-            "skeleton-dragons",
-            "tombstone",
-            "zap"
-          ],
-          "games": 130,
-          "wins": 63
-        },
-        {
-          "cards": [
-            "arrows",
-            "balloon",
-            "barbarians",
-            "inferno-dragon",
-            "lava-hound",
-            "miner",
-            "skeleton-dragons",
-            "zap"
-          ],
-          "games": 123,
-          "wins": 55
-        },
-        {
-          "cards": [
-            "arrows",
-            "balloon",
-            "barbarians",
-            "lava-hound",
-            "lightning",
-            "mega-minion",
-            "minions",
-            "skeleton-army"
-          ],
-          "games": 19,
-          "wins": 5
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "balloon",
-            "barbarians",
-            "fireball",
-            "lava-hound",
-            "minions",
-            "tombstone",
-            "zap"
-          ],
-          "games": 7,
-          "wins": 3
-        },
-        {
-          "cards": [
-            "arrows",
-            "balloon",
-            "barbarians",
-            "freeze",
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "furnace",
+            "giant-skeleton",
             "heal-spirit",
-            "lava-hound",
-            "mega-minion",
-            "skeleton-dragons"
+            "lumberjack",
+            "mother-witch"
+          ],
+          "games": 361,
+          "wins": 183
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "furnace",
+            "giant-skeleton",
+            "heal-spirit",
+            "lumberjack"
+          ],
+          "games": 259,
+          "wins": 121
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "furnace",
+            "giant-skeleton",
+            "lumberjack",
+            "mother-witch"
+          ],
+          "games": 129,
+          "wins": 59
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "giant-skeleton",
+            "heal-spirit",
+            "lumberjack",
+            "mother-witch"
+          ],
+          "games": 74,
+          "wins": 32
+        },
+        {
+          "cards": [
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "furnace",
+            "giant-skeleton",
+            "lumberjack",
+            "mother-witch",
+            "rage"
+          ],
+          "games": 55,
+          "wins": 24
+        },
+        {
+          "cards": [
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "furnace",
+            "giant-skeleton",
+            "heal-spirit",
+            "lumberjack",
+            "royal-ghost"
+          ],
+          "games": 37,
+          "wins": 20
+        },
+        {
+          "cards": [
+            "arrows",
+            "battle-ram",
+            "electro-wizard",
+            "fisherman",
+            "furnace",
+            "giant-skeleton",
+            "mother-witch",
+            "royal-ghost"
+          ],
+          "games": 15,
+          "wins": 6
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "furnace",
+            "giant-skeleton",
+            "mother-witch",
+            "royal-ghost"
           ],
           "games": 6,
           "wins": 3
         },
         {
           "cards": [
-            "balloon",
-            "barbarians",
-            "fireball",
-            "guards",
-            "lava-hound",
-            "mega-minion",
-            "skeleton-dragons",
-            "zap"
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "furnace",
+            "giant-skeleton",
+            "heal-spirit",
+            "royal-ghost"
+          ],
+          "games": 5,
+          "wins": 1
+        },
+        {
+          "cards": [
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "furnace",
+            "giant-skeleton",
+            "heal-spirit",
+            "mother-witch",
+            "royal-ghost"
           ],
           "games": 4,
+          "wins": 1
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "giant-skeleton",
+            "lumberjack",
+            "magic-archer",
+            "mother-witch"
+          ],
+          "games": 3,
+          "wins": 0
+        },
+        {
+          "cards": [
+            "arrows",
+            "bandit",
+            "battle-ram",
+            "electro-wizard",
+            "giant-skeleton",
+            "lumberjack",
+            "mother-witch",
+            "zappies"
+          ],
+          "games": 3,
+          "wins": 1
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-10",
+      "archetype": "Cycle",
+      "usage": 868,
+      "wins": 484,
+      "winRate": 55.6,
+      "avgElixir": 2.9,
+      "cards": [
+        "skeletons",
+        "ice-spirit",
+        "the-log",
+        "cannon",
+        "earthquake",
+        "royal-delivery",
+        "royal-hogs",
+        "archer-queen"
+      ],
+      "evolutions": [
+        "cannon",
+        "royal-hogs"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "archer-queen",
+            "cannon",
+            "earthquake",
+            "ice-spirit",
+            "royal-delivery",
+            "royal-hogs",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 751,
+          "wins": 419
+        },
+        {
+          "cards": [
+            "archer-queen",
+            "bomber",
+            "cannon",
+            "earthquake",
+            "ice-spirit",
+            "royal-delivery",
+            "royal-hogs",
+            "skeletons"
+          ],
+          "games": 35,
+          "wins": 18
+        },
+        {
+          "cards": [
+            "archer-queen",
+            "cannon",
+            "earthquake",
+            "ice-golem",
+            "royal-delivery",
+            "royal-hogs",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 27,
+          "wins": 23
+        },
+        {
+          "cards": [
+            "archer-queen",
+            "cannon",
+            "earthquake",
+            "fire-spirit",
+            "royal-delivery",
+            "royal-hogs",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 21,
+          "wins": 11
+        },
+        {
+          "cards": [
+            "archer-queen",
+            "cannon",
+            "earthquake",
+            "electro-spirit",
+            "royal-delivery",
+            "royal-hogs",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 10,
+          "wins": 3
+        },
+        {
+          "cards": [
+            "archer-queen",
+            "cannon",
+            "earthquake",
+            "giant-snowball",
+            "ice-spirit",
+            "royal-hogs",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 8,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "archer-queen",
+            "cannon",
+            "fireball",
+            "ice-spirit",
+            "royal-delivery",
+            "royal-hogs",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 6,
+          "wins": 2
+        },
+        {
+          "cards": [
+            "archer-queen",
+            "cannon",
+            "fire-spirit",
+            "poison",
+            "royal-delivery",
+            "royal-hogs",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 3,
           "wins": 2
         }
       ],
@@ -1543,10 +1599,148 @@
     },
     {
       "id": "meta-11",
+      "archetype": "Control",
+      "usage": 854,
+      "wins": 460,
+      "winRate": 53.7,
+      "avgElixir": 4.1,
+      "cards": [
+        "giant-snowball",
+        "arrows",
+        "mini-pekka",
+        "zappies",
+        "bowler",
+        "witch",
+        "giant",
+        "graveyard"
+      ],
+      "evolutions": [
+        "witch",
+        "giant-snowball"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "mini-pekka",
+            "witch",
+            "zappies"
+          ],
+          "games": 309,
+          "wins": 173
+        },
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "guards",
+            "witch",
+            "zappies"
+          ],
+          "games": 292,
+          "wins": 141
+        },
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "mini-pekka",
+            "minions",
+            "witch"
+          ],
+          "games": 205,
+          "wins": 125
+        },
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "minions",
+            "witch",
+            "zappies"
+          ],
+          "games": 11,
+          "wins": 6
+        },
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "guards",
+            "minions",
+            "witch"
+          ],
+          "games": 6,
+          "wins": 1
+        },
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "guards",
+            "night-witch",
+            "witch"
+          ],
+          "games": 6,
+          "wins": 4
+        },
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "night-witch",
+            "witch",
+            "zappies"
+          ],
+          "games": 6,
+          "wins": 3
+        },
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "freeze",
+            "goblin-hut",
+            "graveyard",
+            "ice-wizard",
+            "knight",
+            "witch"
+          ],
+          "games": 5,
+          "wins": 3
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-12",
       "archetype": "Beatdown",
-      "usage": 813,
-      "wins": 404,
-      "winRate": 49.7,
+      "usage": 752,
+      "wins": 341,
+      "winRate": 45.5,
       "avgElixir": 3.6,
       "cards": [
         "heal-spirit",
@@ -1554,13 +1748,13 @@
         "tornado",
         "vines",
         "mini-pekka",
-        "wizard",
         "giant",
+        "wizard",
         "sparky"
       ],
       "evolutions": [
         "wizard",
-        "zap"
+        "giant"
       ],
       "towerTroop": null,
       "variants": [
@@ -1575,8 +1769,8 @@
             "wizard",
             "zap"
           ],
-          "games": 569,
-          "wins": 268
+          "games": 465,
+          "wins": 203
         },
         {
           "cards": [
@@ -1589,8 +1783,22 @@
             "wizard",
             "zap"
           ],
-          "games": 151,
-          "wins": 86
+          "games": 212,
+          "wins": 101
+        },
+        {
+          "cards": [
+            "barbarians",
+            "giant",
+            "graveyard",
+            "sparky",
+            "tornado",
+            "wizard",
+            "zap",
+            "zappies"
+          ],
+          "games": 24,
+          "wins": 14
         },
         {
           "cards": [
@@ -1603,40 +1811,12 @@
             "wizard",
             "zap"
           ],
-          "games": 39,
-          "wins": 27
+          "games": 22,
+          "wins": 11
         },
         {
           "cards": [
-            "giant",
-            "mini-pekka",
-            "minions",
-            "skeletons",
-            "sparky",
-            "tornado",
-            "wizard",
-            "zap"
-          ],
-          "games": 13,
-          "wins": 9
-        },
-        {
-          "cards": [
-            "giant",
-            "heal-spirit",
-            "ronin",
-            "skeletons",
-            "sparky",
-            "tornado",
-            "wizard",
-            "zap"
-          ],
-          "games": 8,
-          "wins": 5
-        },
-        {
-          "cards": [
-            "arrows",
+            "electro-wizard",
             "giant",
             "heal-spirit",
             "mini-pekka",
@@ -1645,17 +1825,17 @@
             "wizard",
             "zap"
           ],
-          "games": 7,
+          "games": 5,
           "wins": 3
         },
         {
           "cards": [
             "giant",
+            "heal-spirit",
             "mini-pekka",
-            "minions",
             "skeleton-army",
             "sparky",
-            "tornado",
+            "vines",
             "wizard",
             "zap"
           ],
@@ -1664,155 +1844,17 @@
         },
         {
           "cards": [
-            "arrows",
-            "barbarians",
             "giant",
-            "goblins",
-            "lightning",
-            "minions",
+            "heal-spirit",
+            "mega-minion",
+            "mini-pekka",
             "sparky",
-            "wizard"
-          ],
-          "games": 3,
-          "wins": 2
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-12",
-      "archetype": "Cycle",
-      "usage": 774,
-      "wins": 368,
-      "winRate": 47.6,
-      "avgElixir": 2.8,
-      "cards": [
-        "skeletons",
-        "electro-spirit",
-        "barbarian-barrel",
-        "firecracker",
-        "earthquake",
-        "tesla",
-        "mighty-miner",
-        "hog-rider"
-      ],
-      "evolutions": [
-        "tesla",
-        "firecracker"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "barbarian-barrel",
-            "earthquake",
-            "electro-spirit",
-            "firecracker",
-            "hog-rider",
-            "mighty-miner",
-            "skeletons",
-            "tesla"
-          ],
-          "games": 435,
-          "wins": 196
-        },
-        {
-          "cards": [
-            "earthquake",
-            "electro-spirit",
-            "firecracker",
-            "hog-rider",
-            "mighty-miner",
-            "skeletons",
-            "tesla",
-            "the-log"
-          ],
-          "games": 227,
-          "wins": 118
-        },
-        {
-          "cards": [
-            "earthquake",
-            "firecracker",
-            "hog-rider",
-            "ice-spirit",
-            "mighty-miner",
-            "skeletons",
-            "tesla",
-            "the-log"
-          ],
-          "games": 60,
-          "wins": 30
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "earthquake",
-            "firecracker",
-            "hog-rider",
-            "ice-spirit",
-            "mighty-miner",
-            "skeletons",
-            "tesla"
-          ],
-          "games": 23,
-          "wins": 10
-        },
-        {
-          "cards": [
-            "earthquake",
-            "electro-spirit",
-            "firecracker",
-            "goblins",
-            "hog-rider",
-            "mighty-miner",
-            "tesla",
-            "the-log"
-          ],
-          "games": 5,
-          "wins": 2
-        },
-        {
-          "cards": [
-            "bats",
-            "earthquake",
-            "firecracker",
-            "hog-rider",
-            "mighty-miner",
-            "skeletons",
-            "tesla",
-            "the-log"
+            "tornado",
+            "wizard",
+            "zap"
           ],
           "games": 4,
-          "wins": 4
-        },
-        {
-          "cards": [
-            "earthquake",
-            "electro-spirit",
-            "firecracker",
-            "guards",
-            "hog-rider",
-            "mighty-miner",
-            "tesla",
-            "the-log"
-          ],
-          "games": 4,
-          "wins": 1
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "bats",
-            "earthquake",
-            "electro-spirit",
-            "firecracker",
-            "hog-rider",
-            "mighty-miner",
-            "tesla"
-          ],
-          "games": 3,
-          "wins": 1
+          "wins": 3
         }
       ],
       "momentum": 0
@@ -1820,533 +1862,63 @@
     {
       "id": "meta-13",
       "archetype": "Beatdown",
-      "usage": 693,
-      "wins": 335,
-      "winRate": 48.4,
-      "avgElixir": 4.1,
+      "usage": 729,
+      "wins": 391,
+      "winRate": 53.5,
+      "avgElixir": 3,
       "cards": [
-        "zap",
-        "bomber",
-        "arrows",
-        "mini-pekka",
-        "phoenix",
-        "night-witch",
-        "elite-barbarians",
-        "golem"
+        "skeletons",
+        "electro-spirit",
+        "barbarian-barrel",
+        "royal-ghost",
+        "fisherman",
+        "hunter",
+        "fireball",
+        "royal-giant"
       ],
       "evolutions": [
-        "elite-barbarians",
-        "zap"
+        "royal-giant",
+        "royal-ghost"
       ],
       "towerTroop": null,
       "variants": [
         {
           "cards": [
-            "arrows",
-            "bomber",
-            "elite-barbarians",
-            "golem",
-            "mini-pekka",
-            "night-witch",
-            "phoenix",
-            "zap"
-          ],
-          "games": 479,
-          "wins": 231
-        },
-        {
-          "cards": [
-            "bomber",
-            "elite-barbarians",
+            "barbarian-barrel",
+            "electro-spirit",
             "fireball",
-            "golem",
-            "mini-pekka",
-            "night-witch",
-            "phoenix",
-            "zap"
+            "fisherman",
+            "hunter",
+            "royal-ghost",
+            "royal-giant",
+            "skeletons"
           ],
-          "games": 137,
-          "wins": 62
+          "games": 722,
+          "wins": 387
         },
         {
           "cards": [
-            "arrows",
-            "elite-barbarians",
+            "barbarian-barrel",
+            "electro-spirit",
             "fireball",
-            "golem",
-            "mini-pekka",
-            "night-witch",
-            "phoenix",
-            "zap"
+            "fisherman",
+            "goblins",
+            "hunter",
+            "royal-ghost",
+            "royal-giant"
           ],
-          "games": 30,
-          "wins": 19
-        },
-        {
-          "cards": [
-            "arrows",
-            "bomber",
-            "elite-barbarians",
-            "golem",
-            "mega-minion",
-            "mini-pekka",
-            "night-witch",
-            "zap"
-          ],
-          "games": 22,
-          "wins": 13
-        },
-        {
-          "cards": [
-            "arrows",
-            "elite-barbarians",
-            "golem",
-            "mini-pekka",
-            "minions",
-            "night-witch",
-            "phoenix",
-            "zap"
-          ],
-          "games": 11,
-          "wins": 4
-        },
-        {
-          "cards": [
-            "arrows",
-            "elite-barbarians",
-            "elixir-golem",
-            "furnace",
-            "golem",
-            "inferno-dragon",
-            "mini-pekka",
-            "rage"
-          ],
-          "games": 6,
-          "wins": 4
+          "games": 3,
+          "wins": 2
         }
       ],
       "momentum": 0
     },
     {
       "id": "meta-14",
-      "archetype": "Beatdown",
-      "usage": 576,
-      "wins": 304,
-      "winRate": 52.6,
-      "avgElixir": 4,
-      "cards": [
-        "heal-spirit",
-        "ice-golem",
-        "zap",
-        "royal-ghost",
-        "bandit",
-        "elite-barbarians",
-        "elixir-collector",
-        "three-musketeers"
-      ],
-      "evolutions": [
-        "elite-barbarians",
-        "knight"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "bandit",
-            "elite-barbarians",
-            "elixir-collector",
-            "heal-spirit",
-            "ice-golem",
-            "royal-ghost",
-            "three-musketeers",
-            "zap"
-          ],
-          "games": 171,
-          "wins": 89
-        },
-        {
-          "cards": [
-            "archers",
-            "elite-barbarians",
-            "elixir-collector",
-            "heal-spirit",
-            "knight",
-            "monk",
-            "rage",
-            "three-musketeers"
-          ],
-          "games": 156,
-          "wins": 78
-        },
-        {
-          "cards": [
-            "elite-barbarians",
-            "elixir-collector",
-            "fisherman",
-            "heal-spirit",
-            "knight",
-            "rage",
-            "royal-ghost",
-            "three-musketeers"
-          ],
-          "games": 69,
-          "wins": 39
-        },
-        {
-          "cards": [
-            "elite-barbarians",
-            "elixir-collector",
-            "heal-spirit",
-            "hunter",
-            "monk",
-            "ronin",
-            "three-musketeers",
-            "zap"
-          ],
-          "games": 31,
-          "wins": 20
-        },
-        {
-          "cards": [
-            "bomber",
-            "elite-barbarians",
-            "elixir-collector",
-            "heal-spirit",
-            "knight",
-            "monk",
-            "rage",
-            "three-musketeers"
-          ],
-          "games": 29,
-          "wins": 15
-        },
-        {
-          "cards": [
-            "elite-barbarians",
-            "elixir-collector",
-            "heal-spirit",
-            "knight",
-            "monk",
-            "mother-witch",
-            "rage",
-            "three-musketeers"
-          ],
-          "games": 26,
-          "wins": 10
-        },
-        {
-          "cards": [
-            "elite-barbarians",
-            "elixir-collector",
-            "golden-knight",
-            "heal-spirit",
-            "ice-golem",
-            "royal-ghost",
-            "three-musketeers",
-            "zap"
-          ],
-          "games": 19,
-          "wins": 10
-        },
-        {
-          "cards": [
-            "elite-barbarians",
-            "elixir-collector",
-            "heal-spirit",
-            "monk",
-            "musketeer",
-            "skeletons",
-            "three-musketeers",
-            "zap"
-          ],
-          "games": 14,
-          "wins": 12
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "elite-barbarians",
-            "elixir-collector",
-            "golden-knight",
-            "heal-spirit",
-            "royal-ghost",
-            "three-musketeers",
-            "zap"
-          ],
-          "games": 14,
-          "wins": 12
-        },
-        {
-          "cards": [
-            "archers",
-            "elite-barbarians",
-            "elixir-collector",
-            "fire-spirit",
-            "giant-snowball",
-            "knight",
-            "monk",
-            "three-musketeers"
-          ],
-          "games": 4,
-          "wins": 2
-        },
-        {
-          "cards": [
-            "elite-barbarians",
-            "elixir-collector",
-            "heal-spirit",
-            "hunter",
-            "ice-golem",
-            "monk",
-            "rage",
-            "three-musketeers"
-          ],
-          "games": 3,
-          "wins": 1
-        },
-        {
-          "cards": [
-            "bandit",
-            "elite-barbarians",
-            "elixir-collector",
-            "golden-knight",
-            "heal-spirit",
-            "ice-golem",
-            "three-musketeers",
-            "zap"
-          ],
-          "games": 3,
-          "wins": 1
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-15",
-      "archetype": "Control",
-      "usage": 543,
-      "wins": 289,
-      "winRate": 53.1,
-      "avgElixir": 2.9,
-      "cards": [
-        "skeletons",
-        "ice-golem",
-        "giant-snowball",
-        "barbarian-barrel",
-        "miner",
-        "musketeer",
-        "bomb-tower",
-        "balloon"
-      ],
-      "evolutions": [
-        "musketeer",
-        "skeletons"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "balloon",
-            "barbarian-barrel",
-            "bomb-tower",
-            "giant-snowball",
-            "ice-golem",
-            "miner",
-            "musketeer",
-            "skeletons"
-          ],
-          "games": 487,
-          "wins": 263
-        },
-        {
-          "cards": [
-            "balloon",
-            "barbarian-barrel",
-            "bats",
-            "berserker",
-            "bomb-tower",
-            "giant-snowball",
-            "miner",
-            "musketeer"
-          ],
-          "games": 35,
-          "wins": 21
-        },
-        {
-          "cards": [
-            "balloon",
-            "barbarian-barrel",
-            "bomb-tower",
-            "bomber",
-            "giant-snowball",
-            "ice-golem",
-            "miner",
-            "musketeer"
-          ],
-          "games": 5,
-          "wins": 1
-        },
-        {
-          "cards": [
-            "balloon",
-            "barbarian-barrel",
-            "bats",
-            "bomb-tower",
-            "giant-snowball",
-            "ice-golem",
-            "miner",
-            "musketeer"
-          ],
-          "games": 4,
-          "wins": 0
-        },
-        {
-          "cards": [
-            "balloon",
-            "barbarian-barrel",
-            "bomb-tower",
-            "electro-spirit",
-            "giant-snowball",
-            "ice-golem",
-            "miner",
-            "musketeer"
-          ],
-          "games": 4,
-          "wins": 3
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-16",
-      "archetype": "Beatdown",
-      "usage": 523,
-      "wins": 268,
-      "winRate": 51.2,
-      "avgElixir": 4.5,
-      "cards": [
-        "berserker",
-        "barbarian-barrel",
-        "tornado",
-        "skeleton-dragons",
-        "electro-dragon",
-        "elite-barbarians",
-        "elixir-collector",
-        "golem"
-      ],
-      "evolutions": [
-        "elite-barbarians",
-        "electro-dragon"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "barbarian-barrel",
-            "berserker",
-            "electro-dragon",
-            "elite-barbarians",
-            "elixir-collector",
-            "golem",
-            "skeleton-dragons",
-            "tornado"
-          ],
-          "games": 258,
-          "wins": 138
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "elite-barbarians",
-            "elixir-collector",
-            "golem",
-            "mini-pekka",
-            "skeleton-dragons",
-            "vines",
-            "witch"
-          ],
-          "games": 212,
-          "wins": 105
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "barbarian-barrel",
-            "elite-barbarians",
-            "elixir-collector",
-            "golem",
-            "mini-pekka",
-            "vines",
-            "witch"
-          ],
-          "games": 8,
-          "wins": 6
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "elite-barbarians",
-            "elixir-collector",
-            "freeze",
-            "golem",
-            "mini-pekka",
-            "skeleton-dragons",
-            "witch"
-          ],
-          "games": 8,
-          "wins": 4
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "dark-prince",
-            "electro-dragon",
-            "elite-barbarians",
-            "elixir-collector",
-            "golem",
-            "ice-wizard",
-            "tornado"
-          ],
-          "games": 6,
-          "wins": 3
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "berserker",
-            "elite-barbarians",
-            "elixir-collector",
-            "golem",
-            "skeleton-dragons",
-            "vines",
-            "witch"
-          ],
-          "games": 5,
-          "wins": 1
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "barbarian-barrel",
-            "electro-dragon",
-            "elite-barbarians",
-            "elixir-collector",
-            "golem",
-            "mini-pekka",
-            "tornado"
-          ],
-          "games": 3,
-          "wins": 1
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-17",
       "archetype": "Siege",
-      "usage": 500,
-      "wins": 257,
-      "winRate": 51.3,
+      "usage": 707,
+      "wins": 340,
+      "winRate": 48.2,
       "avgElixir": 3,
       "cards": [
         "electro-spirit",
@@ -2375,13 +1947,69 @@
             "the-log",
             "x-bow"
           ],
-          "games": 471,
-          "wins": 236
+          "games": 683,
+          "wins": 330
         },
         {
           "cards": [
             "archers",
-            "ice-wizard",
+            "electro-spirit",
+            "fireball",
+            "ice-golem",
+            "skeletons",
+            "tesla",
+            "the-log",
+            "x-bow"
+          ],
+          "games": 8,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "archers",
+            "fireball",
+            "ice-golem",
+            "ice-spirit",
+            "skeletons",
+            "tesla",
+            "the-log",
+            "x-bow"
+          ],
+          "games": 5,
+          "wins": 2
+        },
+        {
+          "cards": [
+            "archers",
+            "fireball",
+            "giant-snowball",
+            "ice-spirit",
+            "knight",
+            "skeletons",
+            "tesla",
+            "x-bow"
+          ],
+          "games": 4,
+          "wins": 0
+        },
+        {
+          "cards": [
+            "archers",
+            "electro-spirit",
+            "knight",
+            "lightning",
+            "skeletons",
+            "tesla",
+            "the-log",
+            "x-bow"
+          ],
+          "games": 3,
+          "wins": 0
+        },
+        {
+          "cards": [
+            "archers",
+            "ice-spirit",
             "knight",
             "rocket",
             "skeletons",
@@ -2389,173 +2017,615 @@
             "the-log",
             "x-bow"
           ],
-          "games": 27,
-          "wins": 19
+          "games": 3,
+          "wins": 2
         }
       ],
       "momentum": 0
     },
     {
-      "id": "meta-18",
-      "archetype": "Siege",
-      "usage": 498,
-      "wins": 283,
-      "winRate": 56.4,
-      "avgElixir": 4,
+      "id": "meta-15",
+      "archetype": "Beatdown",
+      "usage": 695,
+      "wins": 337,
+      "winRate": 48.6,
+      "avgElixir": 3.8,
       "cards": [
-        "barbarian-barrel",
-        "goblin-gang",
-        "mortar",
-        "fireball",
-        "mother-witch",
-        "goblinstein",
-        "minion-horde",
-        "cannon-cart"
+        "heal-spirit",
+        "zap",
+        "rage",
+        "electro-wizard",
+        "mini-pekka",
+        "giant",
+        "sparky",
+        "elite-barbarians"
       ],
       "evolutions": [
-        "minion-horde",
-        "mortar"
+        "elite-barbarians",
+        "zap"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "electro-wizard",
+            "elite-barbarians",
+            "giant",
+            "heal-spirit",
+            "mini-pekka",
+            "rage",
+            "sparky",
+            "zap"
+          ],
+          "games": 188,
+          "wins": 91
+        },
+        {
+          "cards": [
+            "electro-wizard",
+            "elite-barbarians",
+            "giant",
+            "heal-spirit",
+            "mini-pekka",
+            "mother-witch",
+            "sparky",
+            "zap"
+          ],
+          "games": 184,
+          "wins": 106
+        },
+        {
+          "cards": [
+            "arrows",
+            "elite-barbarians",
+            "giant",
+            "heal-spirit",
+            "mini-pekka",
+            "mother-witch",
+            "sparky",
+            "zap"
+          ],
+          "games": 105,
+          "wins": 47
+        },
+        {
+          "cards": [
+            "arrows",
+            "dark-prince",
+            "electro-wizard",
+            "elite-barbarians",
+            "giant",
+            "heal-spirit",
+            "sparky",
+            "zap"
+          ],
+          "games": 56,
+          "wins": 31
+        },
+        {
+          "cards": [
+            "arrows",
+            "elite-barbarians",
+            "giant",
+            "heal-spirit",
+            "mini-pekka",
+            "sparky",
+            "witch",
+            "zap"
+          ],
+          "games": 34,
+          "wins": 16
+        },
+        {
+          "cards": [
+            "arrows",
+            "electro-wizard",
+            "elite-barbarians",
+            "giant",
+            "heal-spirit",
+            "mini-pekka",
+            "mother-witch",
+            "sparky"
+          ],
+          "games": 18,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "arrows",
+            "dark-prince",
+            "elite-barbarians",
+            "giant",
+            "mega-minion",
+            "mother-witch",
+            "sparky",
+            "zap"
+          ],
+          "games": 15,
+          "wins": 13
+        },
+        {
+          "cards": [
+            "elite-barbarians",
+            "giant",
+            "heal-spirit",
+            "mini-pekka",
+            "minion-horde",
+            "mother-witch",
+            "sparky",
+            "zap"
+          ],
+          "games": 13,
+          "wins": 6
+        },
+        {
+          "cards": [
+            "dark-prince",
+            "elite-barbarians",
+            "giant",
+            "mega-minion",
+            "mother-witch",
+            "sparky",
+            "vines",
+            "zap"
+          ],
+          "games": 11,
+          "wins": 3
+        },
+        {
+          "cards": [
+            "dark-prince",
+            "electro-wizard",
+            "elite-barbarians",
+            "giant",
+            "heal-spirit",
+            "rage",
+            "sparky",
+            "zap"
+          ],
+          "games": 10,
+          "wins": 3
+        },
+        {
+          "cards": [
+            "arrows",
+            "elite-barbarians",
+            "giant",
+            "heal-spirit",
+            "mega-minion",
+            "mother-witch",
+            "sparky",
+            "zap"
+          ],
+          "games": 7,
+          "wins": 4
+        },
+        {
+          "cards": [
+            "elite-barbarians",
+            "giant",
+            "heal-spirit",
+            "mini-pekka",
+            "sparky",
+            "tornado",
+            "wizard",
+            "zap"
+          ],
+          "games": 6,
+          "wins": 2
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-16",
+      "archetype": "Cycle",
+      "usage": 691,
+      "wins": 339,
+      "winRate": 49.1,
+      "avgElixir": 2.8,
+      "cards": [
+        "skeletons",
+        "electro-spirit",
+        "barbarian-barrel",
+        "firecracker",
+        "earthquake",
+        "tesla",
+        "mighty-miner",
+        "hog-rider"
+      ],
+      "evolutions": [
+        "tesla",
+        "firecracker"
       ],
       "towerTroop": null,
       "variants": [
         {
           "cards": [
             "barbarian-barrel",
-            "cannon-cart",
-            "fireball",
-            "goblin-gang",
-            "goblinstein",
-            "minion-horde",
-            "mortar",
-            "mother-witch"
+            "earthquake",
+            "electro-spirit",
+            "firecracker",
+            "hog-rider",
+            "mighty-miner",
+            "skeletons",
+            "tesla"
           ],
-          "games": 321,
-          "wins": 174
+          "games": 391,
+          "wins": 172
         },
         {
           "cards": [
-            "barbarian-barrel",
-            "cannon-cart",
-            "fireball",
-            "goblinstein",
-            "minion-horde",
-            "mortar",
-            "mother-witch",
-            "skeletons"
-          ],
-          "games": 115,
-          "wins": 73
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "cannon-cart",
-            "fireball",
-            "goblinstein",
-            "guards",
-            "minion-horde",
-            "mortar",
-            "mother-witch"
-          ],
-          "games": 15,
-          "wins": 7
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "cannon-cart",
-            "goblinstein",
-            "lightning",
-            "minion-horde",
-            "mortar",
-            "mother-witch",
-            "skeletons"
-          ],
-          "games": 5,
-          "wins": 3
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "cannon-cart",
-            "fireball",
-            "furnace",
-            "goblin-gang",
-            "goblinstein",
-            "minion-horde",
-            "mortar"
-          ],
-          "games": 5,
-          "wins": 3
-        },
-        {
-          "cards": [
-            "cannon-cart",
-            "fireball",
-            "goblin-gang",
-            "goblinstein",
-            "minion-horde",
-            "mortar",
-            "mother-witch",
+            "earthquake",
+            "electro-spirit",
+            "firecracker",
+            "hog-rider",
+            "mighty-miner",
+            "skeletons",
+            "tesla",
             "the-log"
           ],
+          "games": 213,
+          "wins": 116
+        },
+        {
+          "cards": [
+            "earthquake",
+            "hog-rider",
+            "ice-spirit",
+            "mighty-miner",
+            "princess",
+            "royal-delivery",
+            "tesla",
+            "the-log"
+          ],
+          "games": 35,
+          "wins": 29
+        },
+        {
+          "cards": [
+            "earthquake",
+            "firecracker",
+            "hog-rider",
+            "ice-spirit",
+            "mighty-miner",
+            "skeletons",
+            "tesla",
+            "the-log"
+          ],
+          "games": 28,
+          "wins": 12
+        },
+        {
+          "cards": [
+            "earthquake",
+            "electro-spirit",
+            "hog-rider",
+            "mighty-miner",
+            "mother-witch",
+            "skeletons",
+            "tesla",
+            "the-log"
+          ],
+          "games": 12,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "earthquake",
+            "firecracker",
+            "hog-rider",
+            "ice-spirit",
+            "mighty-miner",
+            "skeletons",
+            "tesla"
+          ],
           "games": 4,
+          "wins": 1
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-17",
+      "archetype": "Beatdown",
+      "usage": 651,
+      "wins": 323,
+      "winRate": 49.6,
+      "avgElixir": 4.1,
+      "cards": [
+        "zap",
+        "miner",
+        "arrows",
+        "inferno-dragon",
+        "skeleton-dragons",
+        "balloon",
+        "barbarians",
+        "lava-hound"
+      ],
+      "evolutions": [
+        "zap",
+        "inferno-dragon"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "arrows",
+            "balloon",
+            "barbarians",
+            "inferno-dragon",
+            "lava-hound",
+            "miner",
+            "skeleton-dragons",
+            "zap"
+          ],
+          "games": 291,
+          "wins": 161
+        },
+        {
+          "cards": [
+            "baby-dragon",
+            "balloon",
+            "barbarians",
+            "fireball",
+            "lava-hound",
+            "mega-minion",
+            "tombstone",
+            "zap"
+          ],
+          "games": 225,
+          "wins": 99
+        },
+        {
+          "cards": [
+            "balloon",
+            "barbarians",
+            "fireball",
+            "lava-hound",
+            "mega-minion",
+            "skeleton-dragons",
+            "tombstone",
+            "zap"
+          ],
+          "games": 46,
+          "wins": 15
+        },
+        {
+          "cards": [
+            "arrows",
+            "balloon",
+            "barbarians",
+            "bomber",
+            "giant-snowball",
+            "inferno-dragon",
+            "lava-hound",
+            "void"
+          ],
+          "games": 44,
+          "wins": 24
+        },
+        {
+          "cards": [
+            "arrows",
+            "balloon",
+            "barbarians",
+            "lava-hound",
+            "lightning",
+            "mega-minion",
+            "minions",
+            "skeleton-army"
+          ],
+          "games": 26,
+          "wins": 17
+        },
+        {
+          "cards": [
+            "balloon",
+            "barbarians",
+            "fireball",
+            "inferno-dragon",
+            "lava-hound",
+            "skeleton-dragons",
+            "tombstone",
+            "zap"
+          ],
+          "games": 8,
+          "wins": 6
+        },
+        {
+          "cards": [
+            "arrows",
+            "balloon",
+            "barbarians",
+            "inferno-dragon",
+            "lava-hound",
+            "lightning",
+            "skeleton-dragons",
+            "tombstone"
+          ],
+          "games": 3,
+          "wins": 0
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-18",
+      "archetype": "Control",
+      "usage": 596,
+      "wins": 322,
+      "winRate": 53.8,
+      "avgElixir": 2.8,
+      "cards": [
+        "ice-spirit",
+        "bats",
+        "spear-goblins",
+        "barbarian-barrel",
+        "cannon",
+        "valkyrie",
+        "minion-giant",
+        "fireball"
+      ],
+      "evolutions": [
+        "cannon",
+        "bats"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "barbarian-barrel",
+            "bats",
+            "cannon",
+            "fireball",
+            "ice-spirit",
+            "minion-giant",
+            "spear-goblins",
+            "valkyrie"
+          ],
+          "games": 267,
+          "wins": 135
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "bats",
+            "cannon",
+            "fireball",
+            "minion-giant",
+            "skeletons",
+            "spear-goblins",
+            "valkyrie"
+          ],
+          "games": 132,
+          "wins": 72
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "bats",
+            "cannon",
+            "fire-spirit",
+            "fireball",
+            "minion-giant",
+            "spear-goblins",
+            "valkyrie"
+          ],
+          "games": 94,
+          "wins": 51
+        },
+        {
+          "cards": [
+            "bats",
+            "cannon",
+            "fireball",
+            "ice-wizard",
+            "minion-giant",
+            "skeletons",
+            "the-log",
+            "valkyrie"
+          ],
+          "games": 17,
+          "wins": 15
+        },
+        {
+          "cards": [
+            "archers",
+            "barbarian-barrel",
+            "cannon",
+            "fireball",
+            "minion-giant",
+            "skeletons",
+            "spear-goblins",
+            "valkyrie"
+          ],
+          "games": 16,
+          "wins": 12
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "bats",
+            "cannon",
+            "minion-giant",
+            "poison",
+            "skeletons",
+            "spear-goblins",
+            "valkyrie"
+          ],
+          "games": 15,
+          "wins": 9
+        },
+        {
+          "cards": [
+            "bats",
+            "cannon",
+            "fireball",
+            "minion-giant",
+            "skeletons",
+            "spear-goblins",
+            "the-log",
+            "valkyrie"
+          ],
+          "games": 14,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "bats",
+            "cannon",
+            "fireball",
+            "ice-spirit",
+            "minion-giant",
+            "spear-goblins",
+            "the-log",
+            "valkyrie"
+          ],
+          "games": 11,
+          "wins": 10
+        },
+        {
+          "cards": [
+            "bats",
+            "cannon",
+            "fire-spirit",
+            "fireball",
+            "minion-giant",
+            "spear-goblins",
+            "the-log",
+            "valkyrie"
+          ],
+          "games": 10,
+          "wins": 3
+        },
+        {
+          "cards": [
+            "bats",
+            "cannon",
+            "ice-spirit",
+            "lightning",
+            "minion-giant",
+            "spear-goblins",
+            "the-log",
+            "valkyrie"
+          ],
+          "games": 7,
           "wins": 3
         },
         {
           "cards": [
             "barbarian-barrel",
-            "cannon-cart",
-            "fireball",
-            "furnace",
-            "goblinstein",
-            "minion-horde",
-            "mortar",
-            "skeletons"
-          ],
-          "games": 3,
-          "wins": 1
-        },
-        {
-          "cards": [
-            "arrows",
             "bats",
-            "goblin-gang",
-            "goblinstein",
-            "miner",
-            "minion-horde",
-            "mortar",
-            "skeleton-dragons"
-          ],
-          "games": 3,
-          "wins": 1
-        },
-        {
-          "cards": [
-            "arrows",
-            "cannon-cart",
-            "goblinstein",
-            "miner",
-            "minion-horde",
-            "mortar",
-            "rascals",
-            "skeleton-dragons"
-          ],
-          "games": 3,
-          "wins": 2
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
+            "berserker",
+            "cannon",
             "fireball",
-            "furnace",
-            "goblin-gang",
-            "goblinstein",
-            "minion-horde",
-            "mortar",
-            "royal-ghost"
+            "minion-giant",
+            "spear-goblins",
+            "valkyrie"
           ],
-          "games": 3,
+          "games": 5,
           "wins": 2
         }
       ],
@@ -2563,104 +2633,10 @@
     },
     {
       "id": "meta-19",
-      "archetype": "Control",
-      "usage": 497,
-      "wins": 269,
-      "winRate": 53.9,
-      "avgElixir": 3.4,
-      "cards": [
-        "barbarian-barrel",
-        "tombstone",
-        "ice-wizard",
-        "knight",
-        "tornado",
-        "baby-dragon",
-        "poison",
-        "graveyard"
-      ],
-      "evolutions": [
-        "baby-dragon",
-        "knight"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "baby-dragon",
-            "barbarian-barrel",
-            "graveyard",
-            "ice-wizard",
-            "knight",
-            "poison",
-            "tombstone",
-            "tornado"
-          ],
-          "games": 497,
-          "wins": 269
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-20",
-      "archetype": "Beatdown",
-      "usage": 485,
-      "wins": 253,
-      "winRate": 52,
-      "avgElixir": 3,
-      "cards": [
-        "skeletons",
-        "electro-spirit",
-        "barbarian-barrel",
-        "royal-ghost",
-        "fisherman",
-        "fireball",
-        "hunter",
-        "royal-giant"
-      ],
-      "evolutions": [
-        "royal-giant",
-        "royal-ghost"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "barbarian-barrel",
-            "electro-spirit",
-            "fireball",
-            "fisherman",
-            "hunter",
-            "royal-ghost",
-            "royal-giant",
-            "skeletons"
-          ],
-          "games": 471,
-          "wins": 249
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "fisherman",
-            "hunter",
-            "ice-spirit",
-            "lightning",
-            "royal-ghost",
-            "royal-giant",
-            "skeletons"
-          ],
-          "games": 6,
-          "wins": 1
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-21",
       "archetype": "Cycle",
-      "usage": 480,
-      "wins": 255,
-      "winRate": 52.9,
+      "usage": 587,
+      "wins": 305,
+      "winRate": 51.9,
       "avgElixir": 2.6,
       "cards": [
         "skeletons",
@@ -2689,8 +2665,8 @@
             "mighty-miner",
             "skeletons"
           ],
-          "games": 452,
-          "wins": 244
+          "games": 465,
+          "wins": 240
         },
         {
           "cards": [
@@ -2703,36 +2679,172 @@
             "skeletons",
             "the-log"
           ],
-          "games": 13,
-          "wins": 4
+          "games": 77,
+          "wins": 46
         },
         {
           "cards": [
-            "barbarian-barrel",
             "cannon",
             "earthquake",
+            "electro-spirit",
             "firecracker",
             "hog-rider",
-            "ice-spirit",
             "mighty-miner",
-            "skeletons"
+            "skeletons",
+            "the-log"
           ],
-          "games": 4,
-          "wins": 2
+          "games": 24,
+          "wins": 11
         },
         {
           "cards": [
-            "barbarian-barrel",
+            "cannon",
+            "electro-spirit",
+            "fireball",
+            "firecracker",
+            "hog-rider",
+            "mighty-miner",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 12,
+          "wins": 5
+        },
+        {
+          "cards": [
             "cannon",
             "electro-spirit",
             "firecracker",
             "hog-rider",
             "lightning",
             "mighty-miner",
-            "skeletons"
+            "skeletons",
+            "the-log"
           ],
           "games": 3,
+          "wins": 1
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-20",
+      "archetype": "Control",
+      "usage": 570,
+      "wins": 301,
+      "winRate": 52.7,
+      "avgElixir": 2.9,
+      "cards": [
+        "skeletons",
+        "giant-snowball",
+        "barbarian-barrel",
+        "ice-golem",
+        "miner",
+        "musketeer",
+        "bomb-tower",
+        "balloon"
+      ],
+      "evolutions": [
+        "musketeer",
+        "skeletons"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "balloon",
+            "barbarian-barrel",
+            "bomb-tower",
+            "giant-snowball",
+            "ice-golem",
+            "miner",
+            "musketeer",
+            "skeletons"
+          ],
+          "games": 563,
+          "wins": 299
+        },
+        {
+          "cards": [
+            "balloon",
+            "barbarian-barrel",
+            "bats",
+            "berserker",
+            "bomb-tower",
+            "giant-snowball",
+            "miner",
+            "musketeer"
+          ],
+          "games": 3,
+          "wins": 2
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-21",
+      "archetype": "Beatdown",
+      "usage": 493,
+      "wins": 225,
+      "winRate": 45.9,
+      "avgElixir": 4,
+      "cards": [
+        "zap",
+        "mega-minion",
+        "tombstone",
+        "baby-dragon",
+        "flying-machine",
+        "fireball",
+        "barbarians",
+        "lava-hound"
+      ],
+      "evolutions": [
+        "zap",
+        "baby-dragon"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "baby-dragon",
+            "barbarians",
+            "fireball",
+            "flying-machine",
+            "lava-hound",
+            "mega-minion",
+            "tombstone",
+            "zap"
+          ],
+          "games": 476,
+          "wins": 220
+        },
+        {
+          "cards": [
+            "baby-dragon",
+            "barbarians",
+            "fireball",
+            "goblin-curse",
+            "lava-hound",
+            "mega-minion",
+            "tombstone",
+            "zap"
+          ],
+          "games": 7,
           "wins": 3
+        },
+        {
+          "cards": [
+            "baby-dragon",
+            "barbarians",
+            "flying-machine",
+            "giant-snowball",
+            "lava-hound",
+            "mega-minion",
+            "miner",
+            "tombstone"
+          ],
+          "games": 4,
+          "wins": 1
         }
       ],
       "momentum": 0
@@ -2740,106 +2852,176 @@
     {
       "id": "meta-22",
       "archetype": "Control",
-      "usage": 451,
-      "wins": 228,
-      "winRate": 50.5,
-      "avgElixir": 3.3,
+      "usage": 469,
+      "wins": 263,
+      "winRate": 55.7,
+      "avgElixir": 4,
       "cards": [
-        "bats",
-        "the-log",
-        "royal-ghost",
-        "cannon",
-        "valkyrie",
-        "minion-giant",
-        "mother-witch",
-        "fireball"
+        "giant-snowball",
+        "arrows",
+        "musketeer",
+        "night-witch",
+        "zappies",
+        "bowler",
+        "giant",
+        "graveyard"
       ],
       "evolutions": [
-        "royal-ghost",
-        "bats"
+        "giant-snowball",
+        "musketeer"
       ],
       "towerTroop": null,
       "variants": [
         {
           "cards": [
-            "bats",
-            "cannon",
-            "fireball",
-            "minion-giant",
-            "mother-witch",
-            "royal-ghost",
-            "the-log",
-            "valkyrie"
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "musketeer",
+            "night-witch",
+            "zappies"
           ],
-          "games": 378,
-          "wins": 194
+          "games": 193,
+          "wins": 113
         },
         {
           "cards": [
-            "barbarian-barrel",
-            "bats",
-            "cannon",
-            "fireball",
-            "minion-giant",
-            "mother-witch",
-            "royal-ghost",
-            "valkyrie"
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "guards",
+            "musketeer",
+            "night-witch"
           ],
-          "games": 33,
+          "games": 119,
+          "wins": 71
+        },
+        {
+          "cards": [
+            "archers",
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "minions",
+            "skeletons"
+          ],
+          "games": 37,
+          "wins": 16
+        },
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "mini-pekka",
+            "musketeer",
+            "zappies"
+          ],
+          "games": 30,
           "wins": 18
         },
         {
           "cards": [
             "archers",
-            "bats",
-            "cannon",
-            "fireball",
-            "minion-giant",
-            "mother-witch",
-            "the-log",
-            "valkyrie"
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "mini-pekka",
+            "zappies"
           ],
-          "games": 16,
-          "wins": 5
+          "games": 30,
+          "wins": 15
         },
         {
           "cards": [
-            "bats",
-            "cannon",
-            "fireball",
-            "minion-giant",
-            "mother-witch",
-            "skeletons",
-            "the-log",
-            "valkyrie"
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "guards",
+            "minions",
+            "musketeer"
           ],
-          "games": 11,
-          "wins": 6
+          "games": 15,
+          "wins": 13
         },
         {
           "cards": [
-            "bats",
-            "fireball",
-            "goblin-hut",
-            "minion-giant",
-            "mother-witch",
-            "royal-ghost",
-            "the-log",
-            "valkyrie"
+            "archers",
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "mini-pekka",
+            "minions"
           ],
-          "games": 4,
+          "games": 13,
+          "wins": 8
+        },
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "minions",
+            "musketeer",
+            "night-witch"
+          ],
+          "games": 6,
           "wins": 1
         },
         {
           "cards": [
-            "barbarian-barrel",
-            "bats",
-            "cannon",
-            "fireball",
-            "minion-giant",
-            "mother-witch",
-            "skeletons",
-            "valkyrie"
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "mini-pekka",
+            "minions",
+            "musketeer"
+          ],
+          "games": 3,
+          "wins": 0
+        },
+        {
+          "cards": [
+            "arrows",
+            "barbarians",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "musketeer",
+            "zappies"
+          ],
+          "games": 3,
+          "wins": 1
+        },
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "giant",
+            "giant-snowball",
+            "graveyard",
+            "minions",
+            "musketeer",
+            "zappies"
           ],
           "games": 3,
           "wins": 1
@@ -2850,449 +3032,91 @@
     {
       "id": "meta-23",
       "archetype": "Control",
-      "usage": 441,
-      "wins": 230,
-      "winRate": 52,
-      "avgElixir": 3.8,
+      "usage": 457,
+      "wins": 269,
+      "winRate": 58.3,
+      "avgElixir": 2.9,
       "cards": [
-        "wall-breakers",
-        "zap",
-        "arrows",
-        "goblin-gang",
-        "bandit",
-        "archer-queen",
-        "prince",
-        "mega-knight"
+        "fire-spirit",
+        "skeletons",
+        "giant-snowball",
+        "knight",
+        "goblin-drill",
+        "poison",
+        "goblin-demolisher",
+        "tesla"
       ],
       "evolutions": [
-        "mega-knight",
-        "wall-breakers"
+        "giant-snowball",
+        "goblin-drill"
       ],
       "towerTroop": null,
       "variants": [
         {
           "cards": [
-            "archer-queen",
-            "arrows",
-            "bandit",
-            "goblin-gang",
-            "mega-knight",
-            "prince",
-            "wall-breakers",
-            "zap"
+            "fire-spirit",
+            "giant-snowball",
+            "goblin-demolisher",
+            "goblin-drill",
+            "knight",
+            "poison",
+            "skeletons",
+            "tesla"
           ],
-          "games": 166,
-          "wins": 85
+          "games": 409,
+          "wins": 244
         },
         {
           "cards": [
-            "archer-queen",
-            "arrows",
-            "bandit",
-            "bats",
-            "mega-knight",
-            "prince",
-            "wall-breakers",
-            "zap"
+            "giant-snowball",
+            "goblin-demolisher",
+            "goblin-drill",
+            "ice-spirit",
+            "knight",
+            "skeletons",
+            "tesla",
+            "the-log"
           ],
-          "games": 117,
-          "wins": 63
+          "games": 24,
+          "wins": 11
         },
         {
           "cards": [
-            "archer-queen",
-            "arrows",
-            "bandit",
-            "mega-knight",
-            "minions",
-            "prince",
-            "wall-breakers",
-            "zap"
+            "berserker",
+            "fire-spirit",
+            "giant-snowball",
+            "goblin-demolisher",
+            "goblin-drill",
+            "poison",
+            "skeletons",
+            "tesla"
           ],
-          "games": 111,
-          "wins": 65
+          "games": 11,
+          "wins": 7
         },
         {
           "cards": [
-            "archer-queen",
-            "arrows",
-            "bandit",
-            "bats",
-            "goblin-gang",
-            "mega-knight",
-            "prince",
-            "wall-breakers"
-          ],
-          "games": 27,
-          "wins": 8
-        },
-        {
-          "cards": [
-            "archer-queen",
-            "arrows",
-            "bandit",
-            "goblin-gang",
-            "mega-knight",
-            "prince",
-            "skeleton-dragons",
-            "wall-breakers"
-          ],
-          "games": 9,
-          "wins": 3
-        },
-        {
-          "cards": [
-            "archer-queen",
-            "arrows",
-            "bandit",
-            "bats",
-            "guards",
-            "mega-knight",
-            "prince",
-            "wall-breakers"
-          ],
-          "games": 4,
-          "wins": 3
-        },
-        {
-          "cards": [
-            "archer-queen",
-            "arrows",
-            "goblin-gang",
-            "lumberjack",
-            "mega-knight",
-            "minions",
-            "prince",
-            "wall-breakers"
+            "fire-spirit",
+            "goblin-demolisher",
+            "goblin-drill",
+            "knight",
+            "poison",
+            "skeletons",
+            "tesla",
+            "the-log"
           ],
           "games": 3,
-          "wins": 1
+          "wins": 2
         }
       ],
       "momentum": 0
     },
     {
       "id": "meta-24",
-      "archetype": "Cycle",
-      "usage": 415,
-      "wins": 226,
-      "winRate": 54.2,
-      "avgElixir": 3.8,
-      "cards": [
-        "electro-spirit",
-        "barbarian-barrel",
-        "arrows",
-        "goblin-cage",
-        "zappies",
-        "flying-machine",
-        "royal-hogs",
-        "royal-recruits"
-      ],
-      "evolutions": [
-        "royal-recruits",
-        "goblin-cage"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "arrows",
-            "barbarian-barrel",
-            "electro-spirit",
-            "flying-machine",
-            "goblin-cage",
-            "royal-hogs",
-            "royal-recruits",
-            "zappies"
-          ],
-          "games": 236,
-          "wins": 123
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "electro-spirit",
-            "fireball",
-            "flying-machine",
-            "goblin-cage",
-            "royal-hogs",
-            "royal-recruits",
-            "zappies"
-          ],
-          "games": 96,
-          "wins": 59
-        },
-        {
-          "cards": [
-            "arrows",
-            "barbarian-barrel",
-            "flying-machine",
-            "goblin-cage",
-            "goblin-curse",
-            "royal-hogs",
-            "royal-recruits",
-            "zappies"
-          ],
-          "games": 41,
-          "wins": 23
-        },
-        {
-          "cards": [
-            "arrows",
-            "barbarian-barrel",
-            "flying-machine",
-            "goblin-cage",
-            "goblin-demolisher",
-            "royal-hogs",
-            "royal-recruits",
-            "zappies"
-          ],
-          "games": 32,
-          "wins": 19
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-25",
-      "archetype": "Control",
-      "usage": 406,
-      "wins": 192,
-      "winRate": 47.5,
-      "avgElixir": 2.5,
-      "cards": [
-        "skeletons",
-        "fire-spirit",
-        "giant-snowball",
-        "bomber",
-        "knight",
-        "cannon",
-        "goblin-drill",
-        "poison"
-      ],
-      "evolutions": [
-        "goblin-drill",
-        "giant-snowball"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "bomber",
-            "cannon",
-            "fire-spirit",
-            "giant-snowball",
-            "goblin-drill",
-            "knight",
-            "poison",
-            "skeletons"
-          ],
-          "games": 396,
-          "wins": 189
-        },
-        {
-          "cards": [
-            "bomber",
-            "cannon",
-            "giant-snowball",
-            "goblin-drill",
-            "knight",
-            "mirror",
-            "poison",
-            "skeletons"
-          ],
-          "games": 4,
-          "wins": 2
-        },
-        {
-          "cards": [
-            "bomber",
-            "cannon",
-            "fire-spirit",
-            "giant-snowball",
-            "goblin-drill",
-            "knight",
-            "rocket",
-            "skeletons"
-          ],
-          "games": 3,
-          "wins": 1
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-26",
-      "archetype": "Beatdown",
-      "usage": 401,
-      "wins": 212,
-      "winRate": 52.7,
-      "avgElixir": 3.8,
-      "cards": [
-        "heal-spirit",
-        "zap",
-        "rage",
-        "electro-wizard",
-        "mini-pekka",
-        "giant",
-        "elite-barbarians",
-        "sparky"
-      ],
-      "evolutions": [
-        "elite-barbarians",
-        "zap"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "electro-wizard",
-            "elite-barbarians",
-            "giant",
-            "heal-spirit",
-            "mini-pekka",
-            "rage",
-            "sparky",
-            "zap"
-          ],
-          "games": 244,
-          "wins": 137
-        },
-        {
-          "cards": [
-            "dark-prince",
-            "electro-wizard",
-            "elite-barbarians",
-            "giant",
-            "heal-spirit",
-            "rage",
-            "sparky",
-            "zap"
-          ],
-          "games": 89,
-          "wins": 39
-        },
-        {
-          "cards": [
-            "arrows",
-            "dark-prince",
-            "elite-barbarians",
-            "giant",
-            "mega-minion",
-            "mother-witch",
-            "sparky",
-            "zap"
-          ],
-          "games": 14,
-          "wins": 9
-        },
-        {
-          "cards": [
-            "elite-barbarians",
-            "giant",
-            "heal-spirit",
-            "mini-pekka",
-            "mother-witch",
-            "rage",
-            "sparky",
-            "zap"
-          ],
-          "games": 11,
-          "wins": 5
-        },
-        {
-          "cards": [
-            "electro-wizard",
-            "elite-barbarians",
-            "giant",
-            "mini-pekka",
-            "mother-witch",
-            "rage",
-            "sparky",
-            "zap"
-          ],
-          "games": 7,
-          "wins": 5
-        },
-        {
-          "cards": [
-            "arrows",
-            "electro-wizard",
-            "elite-barbarians",
-            "giant",
-            "heal-spirit",
-            "mini-pekka",
-            "sparky",
-            "zap"
-          ],
-          "games": 6,
-          "wins": 3
-        },
-        {
-          "cards": [
-            "elite-barbarians",
-            "giant",
-            "heal-spirit",
-            "mini-pekka",
-            "phoenix",
-            "rage",
-            "sparky",
-            "zap"
-          ],
-          "games": 6,
-          "wins": 4
-        },
-        {
-          "cards": [
-            "arrows",
-            "bats",
-            "electro-wizard",
-            "elite-barbarians",
-            "giant",
-            "mini-pekka",
-            "sparky",
-            "zap"
-          ],
-          "games": 4,
-          "wins": 1
-        },
-        {
-          "cards": [
-            "arrows",
-            "electro-wizard",
-            "elite-barbarians",
-            "giant",
-            "heal-spirit",
-            "mini-pekka",
-            "rage",
-            "sparky"
-          ],
-          "games": 4,
-          "wins": 1
-        },
-        {
-          "cards": [
-            "dark-prince",
-            "elite-barbarians",
-            "giant",
-            "mega-minion",
-            "mother-witch",
-            "sparky",
-            "vines",
-            "zap"
-          ],
-          "games": 3,
-          "wins": 0
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-27",
       "archetype": "Siege",
-      "usage": 374,
-      "wins": 202,
-      "winRate": 53.7,
+      "usage": 433,
+      "wins": 241,
+      "winRate": 55.3,
       "avgElixir": 3.9,
       "cards": [
         "zap",
@@ -3300,9 +3124,9 @@
         "goblin-gang",
         "mortar",
         "mother-witch",
-        "bowler",
         "minion-horde",
-        "ronin"
+        "bowler",
+        "rascals"
       ],
       "evolutions": [
         "minion-horde",
@@ -3318,11 +3142,11 @@
             "minion-horde",
             "mortar",
             "mother-witch",
-            "ronin",
+            "rascals",
             "zap"
           ],
-          "games": 268,
-          "wins": 147
+          "games": 162,
+          "wins": 89
         },
         {
           "cards": [
@@ -3335,8 +3159,8 @@
             "mother-witch",
             "rascals"
           ],
-          "games": 41,
-          "wins": 27
+          "games": 147,
+          "wins": 67
         },
         {
           "cards": [
@@ -3349,121 +3173,343 @@
             "mortar",
             "princess"
           ],
-          "games": 32,
-          "wins": 13
+          "games": 33,
+          "wins": 21
+        },
+        {
+          "cards": [
+            "arrows",
+            "bowler",
+            "guards",
+            "miner",
+            "minion-horde",
+            "mortar",
+            "mother-witch",
+            "rascals"
+          ],
+          "games": 31,
+          "wins": 28
         },
         {
           "cards": [
             "bowler",
+            "cannon-cart",
+            "fireball",
             "furnace",
+            "guards",
+            "minion-horde",
+            "mortar",
+            "mother-witch"
+          ],
+          "games": 28,
+          "wins": 18
+        },
+        {
+          "cards": [
+            "bowler",
             "goblin-gang",
             "miner",
             "minion-horde",
             "mortar",
+            "mother-witch",
             "ronin",
             "zap"
           ],
-          "games": 19,
+          "games": 13,
+          "wins": 7
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "bowler",
+            "fireball",
+            "goblin-gang",
+            "minion-horde",
+            "mortar",
+            "mother-witch",
+            "rascals"
+          ],
+          "games": 10,
           "wins": 8
-        },
-        {
-          "cards": [
-            "bowler",
-            "miner",
-            "minion-horde",
-            "mortar",
-            "mother-witch",
-            "ronin",
-            "skeletons",
-            "zap"
-          ],
-          "games": 3,
-          "wins": 2
-        },
-        {
-          "cards": [
-            "bowler",
-            "goblin-gang",
-            "miner",
-            "minion-horde",
-            "mortar",
-            "mother-witch",
-            "rascals",
-            "zap"
-          ],
-          "games": 3,
-          "wins": 0
         }
       ],
       "momentum": 0
     },
     {
-      "id": "meta-28",
+      "id": "meta-25",
       "archetype": "Control",
-      "usage": 367,
-      "wins": 190,
-      "winRate": 51.6,
-      "avgElixir": 2.9,
+      "usage": 409,
+      "wins": 234,
+      "winRate": 56.7,
+      "avgElixir": 2.8,
       "cards": [
-        "fire-spirit",
-        "skeletons",
-        "giant-snowball",
-        "knight",
-        "goblin-drill",
-        "tesla",
-        "poison",
-        "goblin-demolisher"
+        "ice-spirit",
+        "wall-breakers",
+        "goblin-barrel",
+        "skeleton-army",
+        "princess",
+        "dart-goblin",
+        "cannon",
+        "valkyrie"
       ],
       "evolutions": [
-        "goblin-drill",
-        "giant-snowball"
+        "skeleton-army",
+        "goblin-barrel"
       ],
       "towerTroop": null,
       "variants": [
         {
           "cards": [
-            "fire-spirit",
-            "giant-snowball",
-            "goblin-demolisher",
-            "goblin-drill",
-            "knight",
-            "poison",
-            "skeletons",
-            "tesla"
+            "cannon",
+            "dart-goblin",
+            "goblin-barrel",
+            "ice-spirit",
+            "princess",
+            "skeleton-army",
+            "valkyrie",
+            "wall-breakers"
           ],
-          "games": 296,
-          "wins": 155
+          "games": 368,
+          "wins": 213
         },
         {
           "cards": [
-            "berserker",
-            "fire-spirit",
-            "giant-snowball",
-            "goblin-demolisher",
-            "goblin-drill",
-            "poison",
-            "skeletons",
-            "tesla"
+            "cannon",
+            "dart-goblin",
+            "electro-spirit",
+            "goblin-barrel",
+            "princess",
+            "skeleton-army",
+            "valkyrie",
+            "wall-breakers"
           ],
-          "games": 57,
-          "wins": 30
+          "games": 33,
+          "wins": 19
+        },
+        {
+          "cards": [
+            "cannon",
+            "dart-goblin",
+            "goblin-barrel",
+            "ice-spirit",
+            "skeleton-army",
+            "the-log",
+            "valkyrie",
+            "wall-breakers"
+          ],
+          "games": 3,
+          "wins": 1
         }
       ],
       "momentum": 0
     },
     {
-      "id": "meta-29",
-      "archetype": "Siege",
-      "usage": 354,
-      "wins": 199,
-      "winRate": 55.7,
-      "avgElixir": 3.5,
+      "id": "meta-26",
+      "archetype": "Beatdown",
+      "usage": 392,
+      "wins": 204,
+      "winRate": 51.9,
+      "avgElixir": 4.4,
       "cards": [
+        "heal-spirit",
+        "rage",
+        "knight",
+        "archers",
+        "monk",
+        "elite-barbarians",
+        "elixir-collector",
+        "three-musketeers"
+      ],
+      "evolutions": [
+        "elite-barbarians",
+        "knight"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "archers",
+            "elite-barbarians",
+            "elixir-collector",
+            "heal-spirit",
+            "knight",
+            "monk",
+            "rage",
+            "three-musketeers"
+          ],
+          "games": 176,
+          "wins": 83
+        },
+        {
+          "cards": [
+            "bandit",
+            "elite-barbarians",
+            "elixir-collector",
+            "heal-spirit",
+            "ice-golem",
+            "royal-ghost",
+            "three-musketeers",
+            "zap"
+          ],
+          "games": 58,
+          "wins": 24
+        },
+        {
+          "cards": [
+            "elite-barbarians",
+            "elixir-collector",
+            "fisherman",
+            "heal-spirit",
+            "knight",
+            "rage",
+            "royal-ghost",
+            "three-musketeers"
+          ],
+          "games": 39,
+          "wins": 22
+        },
+        {
+          "cards": [
+            "elite-barbarians",
+            "elixir-collector",
+            "heal-spirit",
+            "hunter",
+            "monk",
+            "ronin",
+            "three-musketeers",
+            "zap"
+          ],
+          "games": 27,
+          "wins": 19
+        },
+        {
+          "cards": [
+            "bandit",
+            "elite-barbarians",
+            "elixir-collector",
+            "heal-spirit",
+            "monk",
+            "rage",
+            "royal-ghost",
+            "three-musketeers"
+          ],
+          "games": 20,
+          "wins": 12
+        },
+        {
+          "cards": [
+            "elite-barbarians",
+            "elixir-collector",
+            "golden-knight",
+            "heal-spirit",
+            "ice-golem",
+            "royal-ghost",
+            "three-musketeers",
+            "zap"
+          ],
+          "games": 16,
+          "wins": 10
+        },
+        {
+          "cards": [
+            "bomber",
+            "elite-barbarians",
+            "elixir-collector",
+            "heal-spirit",
+            "knight",
+            "monk",
+            "rage",
+            "three-musketeers"
+          ],
+          "games": 13,
+          "wins": 6
+        },
+        {
+          "cards": [
+            "elite-barbarians",
+            "elixir-collector",
+            "heal-spirit",
+            "minions",
+            "monk",
+            "rage",
+            "skeletons",
+            "three-musketeers"
+          ],
+          "games": 5,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "elite-barbarians",
+            "elixir-collector",
+            "heal-spirit",
+            "knight",
+            "monk",
+            "rage",
+            "royal-ghost",
+            "three-musketeers"
+          ],
+          "games": 4,
+          "wins": 4
+        },
+        {
+          "cards": [
+            "bomber",
+            "elite-barbarians",
+            "elixir-collector",
+            "heal-spirit",
+            "monk",
+            "rage",
+            "royal-ghost",
+            "three-musketeers"
+          ],
+          "games": 4,
+          "wins": 3
+        },
+        {
+          "cards": [
+            "elite-barbarians",
+            "elixir-collector",
+            "heal-spirit",
+            "hunter",
+            "knight",
+            "monk",
+            "rage",
+            "three-musketeers"
+          ],
+          "games": 3,
+          "wins": 3
+        },
+        {
+          "cards": [
+            "archers",
+            "bandit",
+            "elite-barbarians",
+            "elixir-collector",
+            "heal-spirit",
+            "monk",
+            "rage",
+            "three-musketeers"
+          ],
+          "games": 3,
+          "wins": 2
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-27",
+      "archetype": "Siege",
+      "usage": 391,
+      "wins": 208,
+      "winRate": 53,
+      "avgElixir": 3.3,
+      "cards": [
+        "electro-spirit",
         "skeletons",
         "the-log",
         "knight",
-        "ice-wizard",
-        "tornado",
+        "archers",
         "tesla",
         "rocket",
         "x-bow"
@@ -3476,20 +3522,6 @@
       "variants": [
         {
           "cards": [
-            "ice-wizard",
-            "knight",
-            "rocket",
-            "skeletons",
-            "tesla",
-            "the-log",
-            "tornado",
-            "x-bow"
-          ],
-          "games": 156,
-          "wins": 82
-        },
-        {
-          "cards": [
             "archers",
             "electro-spirit",
             "knight",
@@ -3499,8 +3531,8 @@
             "the-log",
             "x-bow"
           ],
-          "games": 116,
-          "wins": 69
+          "games": 255,
+          "wins": 137
         },
         {
           "cards": [
@@ -3513,8 +3545,8 @@
             "the-log",
             "x-bow"
           ],
-          "games": 46,
-          "wins": 31
+          "games": 99,
+          "wins": 46
         },
         {
           "cards": [
@@ -3528,112 +3560,208 @@
             "x-bow"
           ],
           "games": 33,
-          "wins": 17
+          "wins": 24
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-28",
+      "archetype": "Beatdown",
+      "usage": 365,
+      "wins": 180,
+      "winRate": 49.4,
+      "avgElixir": 4.1,
+      "cards": [
+        "zap",
+        "bomber",
+        "arrows",
+        "mini-pekka",
+        "phoenix",
+        "night-witch",
+        "elite-barbarians",
+        "golem"
+      ],
+      "evolutions": [
+        "elite-barbarians",
+        "zap"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "arrows",
+            "bomber",
+            "elite-barbarians",
+            "golem",
+            "mini-pekka",
+            "night-witch",
+            "phoenix",
+            "zap"
+          ],
+          "games": 264,
+          "wins": 117
+        },
+        {
+          "cards": [
+            "bomber",
+            "elite-barbarians",
+            "fireball",
+            "golem",
+            "mini-pekka",
+            "night-witch",
+            "phoenix",
+            "zap"
+          ],
+          "games": 70,
+          "wins": 50
+        },
+        {
+          "cards": [
+            "arrows",
+            "elite-barbarians",
+            "golem",
+            "mini-pekka",
+            "minions",
+            "night-witch",
+            "phoenix",
+            "zap"
+          ],
+          "games": 7,
+          "wins": 4
+        },
+        {
+          "cards": [
+            "arrows",
+            "elite-barbarians",
+            "furnace",
+            "golem",
+            "mini-pekka",
+            "night-witch",
+            "phoenix",
+            "zap"
+          ],
+          "games": 4,
+          "wins": 2
+        },
+        {
+          "cards": [
+            "arrows",
+            "baby-dragon",
+            "bomber",
+            "elite-barbarians",
+            "golem",
+            "mini-pekka",
+            "night-witch",
+            "zap"
+          ],
+          "games": 3,
+          "wins": 1
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "elite-barbarians",
+            "golem",
+            "mini-pekka",
+            "musketeer",
+            "phoenix",
+            "skeletons",
+            "zap"
+          ],
+          "games": 3,
+          "wins": 2
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-29",
+      "archetype": "Bait",
+      "usage": 339,
+      "wins": 203,
+      "winRate": 59.1,
+      "avgElixir": 3.9,
+      "cards": [
+        "giant-snowball",
+        "princess",
+        "bandit",
+        "goblin-barrel",
+        "dark-prince",
+        "cannon-cart",
+        "rascals",
+        "rocket"
+      ],
+      "evolutions": [
+        "giant-snowball",
+        "goblin-barrel"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "bandit",
+            "cannon-cart",
+            "dark-prince",
+            "giant-snowball",
+            "goblin-barrel",
+            "princess",
+            "rascals",
+            "rocket"
+          ],
+          "games": 312,
+          "wins": 187
+        },
+        {
+          "cards": [
+            "cannon-cart",
+            "dark-prince",
+            "goblin-barrel",
+            "ice-wizard",
+            "princess",
+            "rascals",
+            "rocket",
+            "the-log"
+          ],
+          "games": 21,
+          "wins": 12
+        },
+        {
+          "cards": [
+            "cannon-cart",
+            "dark-prince",
+            "giant-snowball",
+            "goblin-barrel",
+            "guards",
+            "lightning",
+            "princess",
+            "rascals"
+          ],
+          "games": 5,
+          "wins": 3
         }
       ],
       "momentum": 0
     },
     {
       "id": "meta-30",
-      "archetype": "Bait",
-      "usage": 335,
-      "wins": 160,
-      "winRate": 47.9,
-      "avgElixir": 3.3,
-      "cards": [
-        "goblins",
-        "suspicious-bush",
-        "the-log",
-        "skeleton-barrel",
-        "dart-goblin",
-        "royal-ghost",
-        "rascals",
-        "rocket"
-      ],
-      "evolutions": [
-        "skeleton-barrel",
-        "dart-goblin"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "dart-goblin",
-            "goblins",
-            "rascals",
-            "rocket",
-            "royal-ghost",
-            "skeleton-barrel",
-            "suspicious-bush",
-            "the-log"
-          ],
-          "games": 264,
-          "wins": 129
-        },
-        {
-          "cards": [
-            "berserker",
-            "dart-goblin",
-            "goblin-gang",
-            "rascals",
-            "rocket",
-            "skeleton-barrel",
-            "suspicious-bush",
-            "the-log"
-          ],
-          "games": 34,
-          "wins": 13
-        },
-        {
-          "cards": [
-            "dart-goblin",
-            "freeze",
-            "goblins",
-            "rascals",
-            "royal-ghost",
-            "skeleton-barrel",
-            "suspicious-bush",
-            "the-log"
-          ],
-          "games": 29,
-          "wins": 15
-        },
-        {
-          "cards": [
-            "dart-goblin",
-            "fireball",
-            "goblins",
-            "rascals",
-            "royal-ghost",
-            "skeleton-barrel",
-            "suspicious-bush",
-            "the-log"
-          ],
-          "games": 4,
-          "wins": 1
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-31",
       "archetype": "Siege",
       "usage": 335,
-      "wins": 148,
-      "winRate": 44.7,
-      "avgElixir": 3.6,
+      "wins": 183,
+      "winRate": 54.2,
+      "avgElixir": 4,
       "cards": [
         "barbarian-barrel",
-        "ice-wizard",
-        "skeleton-barrel",
         "goblin-gang",
         "mortar",
+        "mother-witch",
         "fireball",
-        "rascals",
+        "goblinstein",
+        "minion-horde",
         "cannon-cart"
       ],
       "evolutions": [
-        "skeleton-barrel",
+        "minion-horde",
         "mortar"
       ],
       "towerTroop": null,
@@ -3644,613 +3772,119 @@
             "cannon-cart",
             "fireball",
             "goblin-gang",
-            "ice-wizard",
+            "goblinstein",
+            "minion-horde",
             "mortar",
-            "rascals",
-            "skeleton-barrel"
+            "mother-witch"
           ],
-          "games": 169,
-          "wins": 61
+          "games": 183,
+          "wins": 100
         },
         {
           "cards": [
             "barbarian-barrel",
             "cannon-cart",
             "fireball",
-            "ice-wizard",
-            "minions",
+            "goblinstein",
+            "minion-horde",
             "mortar",
-            "rascals",
-            "skeleton-barrel"
+            "mother-witch",
+            "skeletons"
           ],
-          "games": 78,
-          "wins": 40
+          "games": 84,
+          "wins": 42
         },
         {
           "cards": [
             "barbarian-barrel",
             "cannon-cart",
             "fireball",
-            "goblins",
-            "minions",
+            "goblinstein",
+            "ice-wizard",
+            "minion-horde",
             "mortar",
-            "rascals",
-            "skeleton-barrel"
+            "ronin"
           ],
-          "games": 45,
-          "wins": 26
+          "games": 28,
+          "wins": 16
         },
         {
           "cards": [
+            "barbarian-barrel",
             "cannon-cart",
             "fireball",
-            "goblin-gang",
-            "ice-wizard",
+            "goblinstein",
+            "guards",
+            "minion-horde",
             "mortar",
-            "rascals",
-            "skeleton-barrel",
-            "the-log"
+            "mother-witch"
           ],
-          "games": 5,
-          "wins": 0
+          "games": 22,
+          "wins": 15
         },
         {
           "cards": [
+            "barbarian-barrel",
             "cannon-cart",
+            "electro-spirit",
             "fireball",
-            "ice-wizard",
-            "minions",
+            "goblinstein",
+            "minion-horde",
             "mortar",
-            "rascals",
-            "skeleton-barrel",
-            "the-log"
+            "mother-witch"
           ],
-          "games": 4,
-          "wins": 4
+          "games": 3,
+          "wins": 1
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-31",
+      "archetype": "Control",
+      "usage": 307,
+      "wins": 172,
+      "winRate": 55.5,
+      "avgElixir": 2.6,
+      "cards": [
+        "skeletons",
+        "fire-spirit",
+        "giant-snowball",
+        "bomber",
+        "knight",
+        "goblin-drill",
+        "tesla",
+        "poison"
+      ],
+      "evolutions": [
+        "giant-snowball",
+        "goblin-drill"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "bomber",
+            "fire-spirit",
+            "giant-snowball",
+            "goblin-drill",
+            "knight",
+            "poison",
+            "skeletons",
+            "tesla"
+          ],
+          "games": 301,
+          "wins": 171
         }
       ],
       "momentum": 0
     },
     {
       "id": "meta-32",
-      "archetype": "Bait",
-      "usage": 326,
-      "wins": 158,
-      "winRate": 48.6,
-      "avgElixir": 3.3,
-      "cards": [
-        "ice-spirit",
-        "the-log",
-        "princess",
-        "knight",
-        "goblin-barrel",
-        "goblin-gang",
-        "inferno-tower",
-        "rocket"
-      ],
-      "evolutions": [
-        "princess",
-        "goblin-barrel"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "goblin-barrel",
-            "goblin-gang",
-            "ice-spirit",
-            "inferno-tower",
-            "knight",
-            "princess",
-            "rocket",
-            "the-log"
-          ],
-          "games": 326,
-          "wins": 158
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-33",
       "archetype": "Beatdown",
-      "usage": 322,
-      "wins": 158,
-      "winRate": 49.1,
-      "avgElixir": 4.1,
-      "cards": [
-        "rage",
-        "elixir-golem",
-        "arrows",
-        "mini-pekka",
-        "inferno-dragon",
-        "night-witch",
-        "witch",
-        "golem"
-      ],
-      "evolutions": [
-        "witch",
-        "inferno-dragon"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "arrows",
-            "elixir-golem",
-            "golem",
-            "inferno-dragon",
-            "mini-pekka",
-            "night-witch",
-            "rage",
-            "witch"
-          ],
-          "games": 181,
-          "wins": 93
-        },
-        {
-          "cards": [
-            "arrows",
-            "elixir-golem",
-            "goblin-curse",
-            "golem",
-            "inferno-dragon",
-            "mini-pekka",
-            "witch",
-            "zap"
-          ],
-          "games": 137,
-          "wins": 63
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-34",
-      "archetype": "Beatdown",
-      "usage": 317,
-      "wins": 159,
-      "winRate": 50.1,
-      "avgElixir": 3.8,
-      "cards": [
-        "zap",
-        "bats",
-        "skeleton-army",
-        "arrows",
-        "mini-pekka",
-        "giant",
-        "minion-horde",
-        "sparky"
-      ],
-      "evolutions": [
-        "minion-horde",
-        "zap"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "arrows",
-            "bats",
-            "giant",
-            "mini-pekka",
-            "minion-horde",
-            "skeleton-army",
-            "sparky",
-            "zap"
-          ],
-          "games": 193,
-          "wins": 91
-        },
-        {
-          "cards": [
-            "dark-prince",
-            "giant",
-            "mini-pekka",
-            "minion-horde",
-            "mother-witch",
-            "rage",
-            "sparky",
-            "zap"
-          ],
-          "games": 67,
-          "wins": 40
-        },
-        {
-          "cards": [
-            "arrows",
-            "dark-prince",
-            "giant",
-            "goblin-gang",
-            "minion-horde",
-            "skeleton-army",
-            "sparky",
-            "zap"
-          ],
-          "games": 30,
-          "wins": 20
-        },
-        {
-          "cards": [
-            "arrows",
-            "giant",
-            "mini-pekka",
-            "minion-horde",
-            "minions",
-            "skeleton-army",
-            "sparky",
-            "zap"
-          ],
-          "games": 5,
-          "wins": 3
-        },
-        {
-          "cards": [
-            "arrows",
-            "giant",
-            "mini-pekka",
-            "minion-horde",
-            "mother-witch",
-            "skeleton-army",
-            "sparky",
-            "zap"
-          ],
-          "games": 5,
-          "wins": 1
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-35",
-      "archetype": "Beatdown",
-      "usage": 287,
+      "usage": 286,
       "wins": 142,
-      "winRate": 49.5,
-      "avgElixir": 4.6,
-      "cards": [
-        "zap",
-        "tornado",
-        "dark-prince",
-        "phoenix",
-        "electro-dragon",
-        "prince",
-        "elixir-collector",
-        "golem"
-      ],
-      "evolutions": [
-        "electro-dragon",
-        "lumberjack"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "dark-prince",
-            "electro-dragon",
-            "elixir-collector",
-            "golem",
-            "phoenix",
-            "prince",
-            "tornado",
-            "zap"
-          ],
-          "games": 45,
-          "wins": 19
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "battle-healer",
-            "dark-prince",
-            "electro-dragon",
-            "elixir-collector",
-            "golem",
-            "inferno-dragon",
-            "tornado"
-          ],
-          "games": 37,
-          "wins": 20
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "barbarian-barrel",
-            "battle-healer",
-            "dark-prince",
-            "electro-dragon",
-            "elixir-collector",
-            "golem",
-            "tornado"
-          ],
-          "games": 29,
-          "wins": 22
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "dark-prince",
-            "electro-dragon",
-            "elixir-collector",
-            "golem",
-            "lumberjack",
-            "skeleton-dragons",
-            "tornado"
-          ],
-          "games": 27,
-          "wins": 12
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "electro-dragon",
-            "elixir-collector",
-            "golem",
-            "ice-wizard",
-            "lumberjack",
-            "mini-pekka",
-            "tornado"
-          ],
-          "games": 25,
-          "wins": 13
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "battle-healer",
-            "electro-dragon",
-            "elixir-collector",
-            "golem",
-            "ice-wizard",
-            "mini-pekka",
-            "tornado"
-          ],
-          "games": 24,
-          "wins": 10
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "electro-dragon",
-            "elixir-collector",
-            "furnace",
-            "golem",
-            "mirror",
-            "tornado",
-            "valkyrie"
-          ],
-          "games": 23,
-          "wins": 11
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "barbarian-barrel",
-            "battle-healer",
-            "electro-dragon",
-            "elixir-collector",
-            "golem",
-            "mini-pekka",
-            "tornado"
-          ],
-          "games": 22,
-          "wins": 11
-        },
-        {
-          "cards": [
-            "barbarian-barrel",
-            "dark-prince",
-            "electro-dragon",
-            "elixir-collector",
-            "golem",
-            "ice-wizard",
-            "lumberjack",
-            "tornado"
-          ],
-          "games": 17,
-          "wins": 12
-        },
-        {
-          "cards": [
-            "barbarians",
-            "battle-healer",
-            "electro-dragon",
-            "elixir-collector",
-            "golem",
-            "lumberjack",
-            "phoenix",
-            "tornado"
-          ],
-          "games": 9,
-          "wins": 4
-        },
-        {
-          "cards": [
-            "electro-dragon",
-            "elixir-collector",
-            "golem",
-            "ice-wizard",
-            "lumberjack",
-            "mini-pekka",
-            "minions",
-            "tornado"
-          ],
-          "games": 4,
-          "wins": 0
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-36",
-      "archetype": "Bait",
-      "usage": 286,
-      "wins": 147,
-      "winRate": 51.3,
-      "avgElixir": 2.9,
-      "cards": [
-        "ice-spirit",
-        "the-log",
-        "skeleton-army",
-        "knight",
-        "goblin-barrel",
-        "princess",
-        "dart-goblin",
-        "inferno-tower"
-      ],
-      "evolutions": [
-        "skeleton-army",
-        "goblin-barrel"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "dart-goblin",
-            "goblin-barrel",
-            "ice-spirit",
-            "inferno-tower",
-            "knight",
-            "princess",
-            "skeleton-army",
-            "the-log"
-          ],
-          "games": 283,
-          "wins": 146
-        },
-        {
-          "cards": [
-            "dart-goblin",
-            "electro-spirit",
-            "goblin-barrel",
-            "inferno-tower",
-            "knight",
-            "princess",
-            "skeleton-army",
-            "the-log"
-          ],
-          "games": 3,
-          "wins": 1
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-37",
-      "archetype": "Beatdown",
-      "usage": 286,
-      "wins": 147,
-      "winRate": 51.3,
-      "avgElixir": 3.6,
-      "cards": [
-        "heal-spirit",
-        "zap",
-        "rage",
-        "mini-pekka",
-        "dark-prince",
-        "electro-wizard",
-        "goblin-giant",
-        "sparky"
-      ],
-      "evolutions": [
-        "goblin-giant",
-        "zap"
-      ],
-      "towerTroop": null,
-      "variants": [
-        {
-          "cards": [
-            "dark-prince",
-            "electro-wizard",
-            "goblin-giant",
-            "heal-spirit",
-            "mini-pekka",
-            "rage",
-            "sparky",
-            "zap"
-          ],
-          "games": 245,
-          "wins": 132
-        },
-        {
-          "cards": [
-            "arrows",
-            "dark-prince",
-            "goblin-giant",
-            "mega-minion",
-            "mini-pekka",
-            "mother-witch",
-            "rage",
-            "sparky"
-          ],
-          "games": 9,
-          "wins": 4
-        },
-        {
-          "cards": [
-            "dark-prince",
-            "furnace",
-            "goblin-giant",
-            "mega-minion",
-            "mini-pekka",
-            "rage",
-            "sparky",
-            "zap"
-          ],
-          "games": 8,
-          "wins": 3
-        },
-        {
-          "cards": [
-            "dark-prince",
-            "goblin-giant",
-            "mini-pekka",
-            "minions",
-            "mother-witch",
-            "rage",
-            "sparky",
-            "zap"
-          ],
-          "games": 4,
-          "wins": 2
-        },
-        {
-          "cards": [
-            "dark-prince",
-            "goblin-giant",
-            "mega-minion",
-            "mini-pekka",
-            "mother-witch",
-            "rage",
-            "sparky",
-            "zap"
-          ],
-          "games": 3,
-          "wins": 2
-        },
-        {
-          "cards": [
-            "bats",
-            "goblin-gang",
-            "goblin-giant",
-            "heal-spirit",
-            "mini-pekka",
-            "rage",
-            "sparky",
-            "zap"
-          ],
-          "games": 3,
-          "wins": 2
-        }
-      ],
-      "momentum": 0
-    },
-    {
-      "id": "meta-38",
-      "archetype": "Beatdown",
-      "usage": 286,
-      "wins": 139,
-      "winRate": 48.7,
+      "winRate": 49.7,
       "avgElixir": 3.8,
       "cards": [
         "barbarian-barrel",
@@ -4279,252 +3913,968 @@
             "knight",
             "tornado"
           ],
-          "games": 188,
-          "wins": 98
-        },
-        {
-          "cards": [
-            "baby-dragon",
-            "balloon",
-            "barbarian-barrel",
-            "bowler",
-            "freeze",
-            "inferno-dragon",
-            "lumberjack",
-            "tornado"
-          ],
-          "games": 95,
-          "wins": 40
+          "games": 283,
+          "wins": 139
         }
       ],
       "momentum": 0
     },
     {
-      "id": "meta-39",
-      "archetype": "Cycle",
-      "usage": 265,
-      "wins": 138,
-      "winRate": 51.9,
-      "avgElixir": 3.4,
+      "id": "meta-33",
+      "archetype": "Siege",
+      "usage": 273,
+      "wins": 101,
+      "winRate": 38.3,
+      "avgElixir": 3.6,
       "cards": [
-        "ice-spirit",
-        "goblins",
-        "the-log",
-        "tornado",
-        "valkyrie",
-        "hog-rider",
-        "executioner",
-        "rocket"
+        "barbarian-barrel",
+        "skeleton-barrel",
+        "ice-wizard",
+        "goblin-gang",
+        "mortar",
+        "fireball",
+        "cannon-cart",
+        "rascals"
       ],
       "evolutions": [
-        "executioner",
-        "valkyrie"
+        "mortar",
+        "skeleton-barrel"
       ],
       "towerTroop": null,
       "variants": [
         {
           "cards": [
-            "executioner",
-            "goblins",
-            "hog-rider",
-            "ice-spirit",
-            "rocket",
-            "the-log",
-            "tornado",
-            "valkyrie"
+            "barbarian-barrel",
+            "cannon-cart",
+            "fireball",
+            "goblin-gang",
+            "ice-wizard",
+            "mortar",
+            "rascals",
+            "skeleton-barrel"
           ],
-          "games": 257,
-          "wins": 135
+          "games": 149,
+          "wins": 59
         },
         {
           "cards": [
-            "executioner",
+            "barbarian-barrel",
+            "cannon-cart",
+            "fireball",
+            "ice-wizard",
+            "minions",
+            "mortar",
+            "rascals",
+            "skeleton-barrel"
+          ],
+          "games": 43,
+          "wins": 14
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "cannon-cart",
+            "dart-goblin",
+            "fireball",
+            "mortar",
+            "rascals",
+            "skeleton-barrel",
+            "skeleton-king"
+          ],
+          "games": 30,
+          "wins": 18
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "cannon-cart",
+            "fireball",
             "goblins",
-            "hog-rider",
-            "ice-spirit",
-            "lightning",
-            "the-log",
-            "tornado",
-            "valkyrie"
+            "minions",
+            "mortar",
+            "rascals",
+            "skeleton-barrel"
+          ],
+          "games": 13,
+          "wins": 0
+        },
+        {
+          "cards": [
+            "cannon-cart",
+            "fireball",
+            "goblin-gang",
+            "ice-wizard",
+            "mortar",
+            "rascals",
+            "skeleton-barrel",
+            "the-log"
+          ],
+          "games": 6,
+          "wins": 1
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "berserker",
+            "cannon-cart",
+            "fireball",
+            "minions",
+            "mortar",
+            "rascals",
+            "skeleton-barrel"
           ],
           "games": 4,
-          "wins": 2
+          "wins": 1
         }
       ],
       "momentum": 0
     },
     {
-      "id": "meta-40",
-      "archetype": "Bait",
-      "usage": 245,
-      "wins": 117,
-      "winRate": 48,
-      "avgElixir": 4.1,
+      "id": "meta-34",
+      "archetype": "Control",
+      "usage": 267,
+      "wins": 149,
+      "winRate": 55.2,
+      "avgElixir": 2.5,
       "cards": [
-        "zap",
-        "ice-wizard",
-        "royal-ghost",
-        "bandit",
-        "poison",
-        "ram-rider",
-        "spirit-empress",
-        "mega-knight"
+        "skeletons",
+        "fire-spirit",
+        "giant-snowball",
+        "bomber",
+        "knight",
+        "cannon",
+        "goblin-drill",
+        "poison"
       ],
       "evolutions": [
-        "mega-knight",
-        "royal-ghost"
+        "giant-snowball",
+        "goblin-drill"
       ],
       "towerTroop": null,
       "variants": [
         {
           "cards": [
-            "bandit",
-            "ice-wizard",
-            "mega-knight",
+            "bomber",
+            "cannon",
+            "fire-spirit",
+            "giant-snowball",
+            "goblin-drill",
+            "knight",
             "poison",
-            "ram-rider",
-            "royal-ghost",
-            "spirit-empress",
-            "zap"
+            "skeletons"
           ],
-          "games": 89,
-          "wins": 42
+          "games": 194,
+          "wins": 99
         },
         {
           "cards": [
-            "fireball",
-            "furnace",
-            "goblins",
-            "mega-knight",
-            "ram-rider",
-            "royal-ghost",
-            "spirit-empress",
-            "zap"
+            "bomber",
+            "cannon",
+            "fire-spirit",
+            "giant-snowball",
+            "goblin-drill",
+            "knight",
+            "rocket",
+            "skeletons"
           ],
-          "games": 51,
-          "wins": 24
+          "games": 36,
+          "wins": 20
+        },
+        {
+          "cards": [
+            "bomber",
+            "cannon",
+            "electro-spirit",
+            "giant-snowball",
+            "goblin-drill",
+            "knight",
+            "poison",
+            "the-log"
+          ],
+          "games": 19,
+          "wins": 14
+        },
+        {
+          "cards": [
+            "bomber",
+            "cannon",
+            "electro-spirit",
+            "giant-snowball",
+            "goblin-drill",
+            "knight",
+            "poison",
+            "skeletons"
+          ],
+          "games": 8,
+          "wins": 8
         },
         {
           "cards": [
             "berserker",
-            "fireball",
-            "furnace",
-            "lumberjack",
+            "bomber",
+            "cannon",
+            "fire-spirit",
+            "giant-snowball",
+            "goblin-drill",
+            "knight",
+            "poison"
+          ],
+          "games": 5,
+          "wins": 5
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-35",
+      "archetype": "Control",
+      "usage": 250,
+      "wins": 99,
+      "winRate": 40.7,
+      "avgElixir": 3.8,
+      "cards": [
+        "wall-breakers",
+        "zap",
+        "arrows",
+        "bandit",
+        "goblin-gang",
+        "archer-queen",
+        "prince",
+        "mega-knight"
+      ],
+      "evolutions": [
+        "mega-knight",
+        "wall-breakers"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "archer-queen",
+            "arrows",
+            "bandit",
+            "goblin-gang",
             "mega-knight",
-            "ram-rider",
-            "spirit-empress",
+            "prince",
+            "wall-breakers",
             "zap"
           ],
-          "games": 36,
-          "wins": 16
+          "games": 129,
+          "wins": 58
         },
         {
           "cards": [
-            "fireball",
-            "furnace",
-            "goblins",
-            "lumberjack",
+            "archer-queen",
+            "arrows",
+            "bandit",
+            "bats",
             "mega-knight",
-            "ram-rider",
-            "spirit-empress",
+            "prince",
+            "wall-breakers",
             "zap"
+          ],
+          "games": 57,
+          "wins": 17
+        },
+        {
+          "cards": [
+            "archer-queen",
+            "arrows",
+            "bandit",
+            "mega-knight",
+            "minions",
+            "prince",
+            "wall-breakers",
+            "zap"
+          ],
+          "games": 36,
+          "wins": 17
+        },
+        {
+          "cards": [
+            "archer-queen",
+            "arrows",
+            "bandit",
+            "bats",
+            "goblin-gang",
+            "mega-knight",
+            "prince",
+            "wall-breakers"
+          ],
+          "games": 9,
+          "wins": 2
+        },
+        {
+          "cards": [
+            "archer-queen",
+            "archers",
+            "arrows",
+            "bandit",
+            "mega-knight",
+            "prince",
+            "wall-breakers",
+            "zap"
+          ],
+          "games": 9,
+          "wins": 3
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-36",
+      "archetype": "Control",
+      "usage": 248,
+      "wins": 126,
+      "winRate": 50.7,
+      "avgElixir": 3,
+      "cards": [
+        "skeletons",
+        "bats",
+        "the-log",
+        "cannon",
+        "valkyrie",
+        "minion-giant",
+        "poison",
+        "mother-witch"
+      ],
+      "evolutions": [
+        "bats",
+        "cannon"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "bats",
+            "cannon",
+            "minion-giant",
+            "mother-witch",
+            "poison",
+            "skeletons",
+            "the-log",
+            "valkyrie"
+          ],
+          "games": 83,
+          "wins": 46
+        },
+        {
+          "cards": [
+            "bats",
+            "cannon",
+            "fireball",
+            "minion-giant",
+            "mother-witch",
+            "skeletons",
+            "the-log",
+            "valkyrie"
+          ],
+          "games": 55,
+          "wins": 31
+        },
+        {
+          "cards": [
+            "bats",
+            "cannon",
+            "minion-giant",
+            "mother-witch",
+            "poison",
+            "royal-ghost",
+            "the-log",
+            "valkyrie"
+          ],
+          "games": 35,
+          "wins": 18
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "bats",
+            "fireball",
+            "goblin-hut",
+            "minion-giant",
+            "mother-witch",
+            "royal-ghost",
+            "valkyrie"
+          ],
+          "games": 23,
+          "wins": 8
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "bats",
+            "cannon",
+            "fireball",
+            "minion-giant",
+            "mother-witch",
+            "skeletons",
+            "valkyrie"
           ],
           "games": 13,
           "wins": 8
         },
         {
           "cards": [
-            "electro-spirit",
-            "goblins",
-            "mega-knight",
-            "poison",
-            "ram-rider",
+            "bats",
+            "cannon",
+            "fireball",
+            "minion-giant",
+            "mother-witch",
             "royal-ghost",
-            "spirit-empress",
-            "zap"
+            "the-log",
+            "valkyrie"
           ],
-          "games": 6,
-          "wins": 4
+          "games": 11,
+          "wins": 3
         },
         {
           "cards": [
-            "electro-spirit",
-            "giant-snowball",
-            "lightning",
-            "little-prince",
-            "mega-knight",
-            "ram-rider",
+            "barbarian-barrel",
+            "bats",
+            "cannon",
+            "fireball",
+            "minion-giant",
+            "mother-witch",
             "royal-ghost",
-            "spirit-empress"
+            "valkyrie"
+          ],
+          "games": 11,
+          "wins": 2
+        },
+        {
+          "cards": [
+            "bats",
+            "cannon",
+            "fireball",
+            "minion-giant",
+            "mother-witch",
+            "spear-goblins",
+            "the-log",
+            "valkyrie"
+          ],
+          "games": 7,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "bats",
+            "cannon",
+            "fireball",
+            "minion-giant",
+            "mother-witch",
+            "spear-goblins",
+            "valkyrie"
           ],
           "games": 4,
           "wins": 2
         },
         {
           "cards": [
-            "furnace",
-            "goblins",
-            "mega-knight",
+            "bats",
+            "berserker",
+            "cannon",
+            "minion-giant",
+            "mother-witch",
             "poison",
-            "ram-rider",
-            "royal-ghost",
-            "spirit-empress",
-            "zap"
+            "the-log",
+            "valkyrie"
           ],
           "games": 3,
           "wins": 1
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-37",
+      "archetype": "Beatdown",
+      "usage": 242,
+      "wins": 118,
+      "winRate": 48.9,
+      "avgElixir": 3.3,
+      "cards": [
+        "skeletons",
+        "electro-spirit",
+        "barbarian-barrel",
+        "fisherman",
+        "hunter",
+        "fireball",
+        "monk",
+        "royal-giant"
+      ],
+      "evolutions": [
+        "royal-giant",
+        "hunter"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "barbarian-barrel",
+            "electro-spirit",
+            "fireball",
+            "fisherman",
+            "hunter",
+            "monk",
+            "royal-giant",
+            "skeletons"
+          ],
+          "games": 141,
+          "wins": 65
         },
         {
           "cards": [
-            "bandit",
-            "little-prince",
-            "mega-knight",
-            "poison",
-            "ram-rider",
-            "royal-ghost",
-            "spirit-empress",
-            "zap"
+            "barbarian-barrel",
+            "electro-spirit",
+            "fisherman",
+            "hunter",
+            "lightning",
+            "monk",
+            "royal-giant",
+            "skeletons"
+          ],
+          "games": 31,
+          "wins": 14
+        },
+        {
+          "cards": [
+            "electro-spirit",
+            "fisherman",
+            "guards",
+            "hunter",
+            "monk",
+            "rage",
+            "royal-giant",
+            "the-log"
+          ],
+          "games": 15,
+          "wins": 9
+        },
+        {
+          "cards": [
+            "bats",
+            "electro-spirit",
+            "fireball",
+            "fisherman",
+            "hunter",
+            "monk",
+            "rage",
+            "royal-giant"
+          ],
+          "games": 15,
+          "wins": 12
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "bats",
+            "electro-spirit",
+            "fireball",
+            "fisherman",
+            "hunter",
+            "monk",
+            "royal-giant"
+          ],
+          "games": 12,
+          "wins": 9
+        },
+        {
+          "cards": [
+            "electro-spirit",
+            "fireball",
+            "fisherman",
+            "guards",
+            "hunter",
+            "monk",
+            "royal-giant",
+            "the-log"
+          ],
+          "games": 10,
+          "wins": 6
+        },
+        {
+          "cards": [
+            "electro-spirit",
+            "fireball",
+            "fisherman",
+            "hunter",
+            "monk",
+            "royal-giant",
+            "skeletons",
+            "the-log"
+          ],
+          "games": 7,
+          "wins": 0
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "electro-spirit",
+            "fireball",
+            "fisherman",
+            "goblins",
+            "hunter",
+            "monk",
+            "royal-giant"
           ],
           "games": 3,
+          "wins": 1
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-38",
+      "archetype": "Control",
+      "usage": 234,
+      "wins": 110,
+      "winRate": 47.3,
+      "avgElixir": 2.9,
+      "cards": [
+        "ice-spirit",
+        "bats",
+        "spear-goblins",
+        "barbarian-barrel",
+        "tesla",
+        "valkyrie",
+        "fireball",
+        "minion-giant"
+      ],
+      "evolutions": [
+        "tesla",
+        "bats"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "barbarian-barrel",
+            "bats",
+            "fireball",
+            "ice-spirit",
+            "minion-giant",
+            "spear-goblins",
+            "tesla",
+            "valkyrie"
+          ],
+          "games": 160,
+          "wins": 76
+        },
+        {
+          "cards": [
+            "bats",
+            "fireball",
+            "minion-giant",
+            "mother-witch",
+            "skeletons",
+            "tesla",
+            "the-log",
+            "valkyrie"
+          ],
+          "games": 25,
+          "wins": 16
+        },
+        {
+          "cards": [
+            "barbarian-barrel",
+            "electro-spirit",
+            "lightning",
+            "minion-giant",
+            "princess",
+            "skeletons",
+            "tesla",
+            "valkyrie"
+          ],
+          "games": 10,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "bats",
+            "fireball",
+            "minion-giant",
+            "mother-witch",
+            "spear-goblins",
+            "tesla",
+            "the-log",
+            "valkyrie"
+          ],
+          "games": 9,
           "wins": 3
         },
         {
           "cards": [
-            "ice-wizard",
-            "mega-knight",
-            "poison",
-            "ram-rider",
-            "royal-ghost",
-            "skeletons",
-            "spirit-empress",
-            "zap"
+            "barbarian-barrel",
+            "bats",
+            "fireball",
+            "minion-giant",
+            "mother-witch",
+            "spear-goblins",
+            "tesla",
+            "valkyrie"
           ],
-          "games": 3,
+          "games": 4,
           "wins": 1
         },
         {
           "cards": [
-            "furnace",
-            "goblins",
-            "mega-knight",
-            "mini-pekka",
-            "ram-rider",
-            "spirit-empress",
-            "void",
-            "zap"
+            "barbarian-barrel",
+            "bats",
+            "fireball",
+            "minion-giant",
+            "skeletons",
+            "spear-goblins",
+            "tesla",
+            "valkyrie"
           ],
-          "games": 3,
-          "wins": 2
+          "games": 4,
+          "wins": 1
         },
         {
           "cards": [
-            "bandit",
+            "barbarian-barrel",
+            "bats",
+            "fire-spirit",
             "fireball",
+            "minion-giant",
+            "spear-goblins",
+            "tesla",
+            "valkyrie"
+          ],
+          "games": 3,
+          "wins": 0
+        },
+        {
+          "cards": [
+            "archers",
+            "barbarian-barrel",
+            "electro-spirit",
+            "minion-giant",
+            "skeletons",
+            "tesla",
+            "valkyrie",
+            "zap"
+          ],
+          "games": 3,
+          "wins": 3
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-39",
+      "archetype": "Beatdown",
+      "usage": 234,
+      "wins": 115,
+      "winRate": 49.2,
+      "avgElixir": 3.8,
+      "cards": [
+        "zap",
+        "bats",
+        "skeleton-army",
+        "arrows",
+        "mini-pekka",
+        "minion-horde",
+        "giant",
+        "sparky"
+      ],
+      "evolutions": [
+        "minion-horde",
+        "zap"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "arrows",
+            "bats",
+            "giant",
+            "mini-pekka",
+            "minion-horde",
+            "skeleton-army",
+            "sparky",
+            "zap"
+          ],
+          "games": 125,
+          "wins": 64
+        },
+        {
+          "cards": [
+            "giant",
+            "heal-spirit",
             "ice-wizard",
-            "mega-knight",
-            "ram-rider",
-            "royal-ghost",
-            "spirit-empress",
+            "mini-pekka",
+            "minion-horde",
+            "sparky",
+            "tornado",
+            "zap"
+          ],
+          "games": 30,
+          "wins": 13
+        },
+        {
+          "cards": [
+            "arrows",
+            "bats",
+            "giant",
+            "mini-pekka",
+            "minion-horde",
+            "mirror",
+            "sparky",
+            "zap"
+          ],
+          "games": 30,
+          "wins": 20
+        },
+        {
+          "cards": [
+            "dark-prince",
+            "giant",
+            "mini-pekka",
+            "minion-horde",
+            "mother-witch",
+            "rage",
+            "sparky",
+            "zap"
+          ],
+          "games": 24,
+          "wins": 10
+        },
+        {
+          "cards": [
+            "arrows",
+            "giant",
+            "mini-pekka",
+            "minion-horde",
+            "mirror",
+            "skeleton-army",
+            "sparky",
+            "zap"
+          ],
+          "games": 8,
+          "wins": 5
+        },
+        {
+          "cards": [
+            "arrows",
+            "dark-prince",
+            "giant",
+            "goblin-gang",
+            "minion-horde",
+            "skeleton-army",
+            "sparky",
+            "zap"
+          ],
+          "games": 7,
+          "wins": 1
+        },
+        {
+          "cards": [
+            "arrows",
+            "giant",
+            "mini-pekka",
+            "minion-horde",
+            "minions",
+            "skeleton-army",
+            "sparky",
+            "zap"
+          ],
+          "games": 3,
+          "wins": 0
+        }
+      ],
+      "momentum": 0
+    },
+    {
+      "id": "meta-40",
+      "archetype": "Beatdown",
+      "usage": 226,
+      "wins": 100,
+      "winRate": 44.9,
+      "avgElixir": 3.8,
+      "cards": [
+        "bomber",
+        "giant-snowball",
+        "skeleton-army",
+        "minions",
+        "inferno-dragon",
+        "fireball",
+        "balloon",
+        "lava-hound"
+      ],
+      "evolutions": [
+        "inferno-dragon",
+        "skeleton-army"
+      ],
+      "towerTroop": null,
+      "variants": [
+        {
+          "cards": [
+            "balloon",
+            "bomber",
+            "fireball",
+            "giant-snowball",
+            "inferno-dragon",
+            "lava-hound",
+            "minions",
+            "skeleton-army"
+          ],
+          "games": 156,
+          "wins": 68
+        },
+        {
+          "cards": [
+            "balloon",
+            "fireball",
+            "inferno-dragon",
+            "lava-hound",
+            "skeleton-dragons",
+            "tombstone",
+            "valkyrie",
+            "zap"
+          ],
+          "games": 43,
+          "wins": 24
+        },
+        {
+          "cards": [
+            "balloon",
+            "fireball",
+            "guards",
+            "inferno-dragon",
+            "lava-hound",
+            "skeleton-dragons",
+            "valkyrie",
+            "zap"
+          ],
+          "games": 13,
+          "wins": 3
+        },
+        {
+          "cards": [
+            "arrows",
+            "balloon",
+            "inferno-dragon",
+            "lava-hound",
+            "miner",
+            "skeleton-dragons",
+            "valkyrie",
+            "zap"
+          ],
+          "games": 5,
+          "wins": 3
+        },
+        {
+          "cards": [
+            "balloon",
+            "fireball",
+            "inferno-dragon",
+            "lava-hound",
+            "minions",
+            "tombstone",
+            "valkyrie",
             "zap"
           ],
           "games": 3,
